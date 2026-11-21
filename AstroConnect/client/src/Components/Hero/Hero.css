@@ -579,3 +579,229 @@
     transform: scale(1);
   }
 }
+
+
+/* =========================================
+   HERO SECTION - MOBILE RESPONSIVE FIX
+   Existing desktop design remains unchanged
+========================================= */
+
+@media (max-width: 600px) {
+
+  .hero {
+    width: 100%;
+    min-height: auto;
+    overflow: hidden;
+  }
+
+  .hero-container {
+    width: calc(100% - 32px);
+    max-width: 100%;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 35px;
+    padding: 45px 0 40px;
+  }
+
+  /* Hero Content */
+
+  .hero-content {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin: 0 auto;
+  }
+
+  .hero-badge {
+    max-width: 100%;
+    font-size: 0.72rem;
+    padding: 8px 12px;
+    justify-content: center;
+  }
+
+  .hero h1 {
+    width: 100%;
+    max-width: 100%;
+    font-size: clamp(2.15rem, 9.5vw, 3rem);
+    line-height: 1.08;
+    letter-spacing: -0.045em;
+    margin: 22px 0 16px;
+    overflow-wrap: break-word;
+  }
+
+  .hero-description {
+    width: 100%;
+    max-width: 100%;
+    font-size: 0.95rem;
+    line-height: 1.7;
+  }
+
+  /* Buttons */
+
+  .hero-actions {
+    width: 100%;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 25px;
+  }
+
+  .hero-actions button {
+    width: 100%;
+    min-height: 50px;
+    justify-content: center;
+    box-sizing: border-box;
+  }
+
+  /* Trust Statistics */
+
+  .hero-trust {
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: 32px;
+  }
+
+  .trust-item {
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+  }
+
+  .trust-item strong {
+    font-size: 1.1rem;
+  }
+
+  .trust-item span {
+    font-size: 0.68rem;
+  }
+
+  .trust-divider {
+    flex-shrink: 0;
+    margin: 0 3px;
+    height: 30px;
+  }
+
+  /* Right Visual */
+
+  .hero-visual {
+    width: 100%;
+    min-width: 0;
+    min-height: auto;
+    flex-direction: column;
+    gap: 12px;
+    padding: 15px 0;
+    box-sizing: border-box;
+  }
+
+  .hero-glow {
+    width: 280px;
+    height: 280px;
+    max-width: 100%;
+  }
+
+  /* Astrology Card */
+
+  .astrology-card {
+    width: 100%;
+    max-width: 390px;
+    box-sizing: border-box;
+    padding: 22px 15px;
+    border-radius: 22px;
+  }
+
+  .mandala {
+    width: clamp(150px, 55vw, 200px);
+    height: clamp(150px, 55vw, 200px);
+    margin: 25px auto;
+  }
+
+  .hero-ganesh-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .mandala::before {
+    width: 78%;
+    height: 78%;
+  }
+
+  .card-title h3 {
+    font-size: 1.15rem;
+  }
+
+  .card-title p {
+    font-size: 0.82rem;
+  }
+
+  .card-details {
+    gap: 7px;
+    margin-top: 20px;
+  }
+
+  .card-details div {
+    padding: 11px 4px;
+    min-width: 0;
+  }
+
+  .card-details small {
+    font-size: 0.65rem;
+  }
+
+  /* Floating Cards - No More Overlapping */
+
+  .floating-card {
+    position: relative;
+    top: auto;
+    left: auto;
+    right: auto;
+    bottom: auto;
+
+    width: fit-content;
+    max-width: 100%;
+    box-sizing: border-box;
+
+    margin: 0 auto;
+    padding: 10px 13px;
+  }
+
+  .floating-card-one,
+  .floating-card-two {
+    position: relative;
+    inset: auto;
+  }
+
+}
+
+/* Extra Small Mobile Screens */
+
+@media (max-width: 380px) {
+
+  .hero-container {
+    width: calc(100% - 24px);
+  }
+
+  .hero h1 {
+    font-size: 2.15rem;
+  }
+
+  .hero-badge {
+    font-size: 0.66rem;
+  }
+
+  .trust-item strong {
+    font-size: 1rem;
+  }
+
+  .trust-item span {
+    font-size: 0.62rem;
+  }
+
+  .astrology-card {
+    padding: 18px 12px;
+  }
+
+  .floating-card {
+    padding: 9px 11px;
+  }
+
+}

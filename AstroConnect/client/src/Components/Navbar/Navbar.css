@@ -670,3 +670,28 @@
     width: 125px;
   }
 }
+
+
+/* =====================================
+   MOBILE MENU SCROLL + AUTH VISIBILITY
+===================================== */
+
+@media (max-width: 900px) {
+  .mobile-menu {
+    max-height: calc(100vh - 80px);
+    max-height: calc(100dvh - 80px);
+    overflow-y: auto;
+    overflow-x: hidden;
+    overscroll-behavior: contain;
+    padding-bottom: 30px;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  /* Login and Register visibility */
+  .mobile-menu .mobile-register-btn {
+    margin-top: 5px;
+    margin-bottom: 10px;
+    min-height: 46px;
+    text-align: center;
+  }
+}
