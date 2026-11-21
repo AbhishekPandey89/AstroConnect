@@ -805,3 +805,69 @@
   }
 
 }
+
+
+
+
+
+/* =========================================
+   FINAL MOBILE OVERFLOW FIX
+   Desktop design remains unchanged
+========================================= */
+
+@media (max-width: 600px) {
+
+  .hero,
+  .hero * {
+    box-sizing: border-box;
+  }
+
+  .hero {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
+  .hero-container {
+    width: calc(100% - 32px);
+    max-width: 100%;
+    min-width: 0;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero-content {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .hero h1 {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    font-size: clamp(2rem, 8.5vw, 2.7rem);
+    overflow-wrap: anywhere;
+  }
+
+  .hero h1 span {
+    max-width: 100%;
+    white-space: normal;
+  }
+
+  .hero-description {
+    width: 100%;
+    max-width: 100%;
+    overflow-wrap: break-word;
+  }
+
+  .hero-actions {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .hero-actions button {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+}
