@@ -871,3 +871,129 @@
     box-sizing: border-box;
   }
 }
+
+
+/* =========================================
+   ASTROLOGY CARD - SIZE & TEXT POSITION FIX
+========================================= */
+
+@media (min-width: 1001px) {
+  .hero-visual {
+    align-items: flex-start;
+    padding-top: 90px;
+    min-height: 620px;
+  }
+}
+
+.astrology-card {
+  width: min(450px, 90%);
+  min-height: 410px;
+  box-sizing: border-box;
+  padding: 25px 28px 30px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+/* Top brand label */
+.card-top {
+  order: 1;
+  width: 100%;
+  flex-shrink: 0;
+}
+
+/* Ganesh Ji circle */
+.mandala {
+  order: 2;
+  position: relative;
+  width: 280px;
+  height: 280px;
+  min-height: 180px;
+  margin: 15px auto 12px;
+  flex-shrink: 0;
+  overflow: visible;
+}
+
+/* Ganesh Ji image */
+.hero-ganesh-image {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+/* Outer circle */
+.mandala::before {
+  width: 315px;
+  height: 315px;
+  z-index: 3;
+  pointer-events: none;
+}
+
+/* Heading and description below image */
+.card-title {
+  order: 3;
+  position: relative;
+  z-index: 4;
+  width: 100%;
+  text-align: center;
+  margin-top: 5px;
+   transform: translateY(200px);
+}
+
+.card-title h3 {
+  margin: 5px 0;
+}
+
+.card-title p {
+  margin: 8px 0 0;
+}
+
+/* Bottom details */
+.card-details {
+  order: 4;
+  width: 100%;
+  margin-top: 20px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .astrology-card {
+  width: min(450px, 90%);
+  min-height: 360px;
+  box-sizing: border-box;
+  padding: 25px 28px 30px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+  .mandala {
+  order: 2;
+  position: relative;
+  width: 280px;
+  height: 280px;
+  min-height: 300px;
+  margin: 15px auto 12px;
+  flex-shrink: 0;
+  overflow: visible;
+}
+
+  .mandala::before {
+  width: 300px;
+  height: 300px;
+  z-index: 3;
+  pointer-events: none;
+}
+
+  .hero-ganesh-image {
+    width: 100%;
+    height: 100%;
+  }
+}

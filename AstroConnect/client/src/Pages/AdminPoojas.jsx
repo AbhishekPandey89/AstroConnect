@@ -48,7 +48,7 @@ const AdminPoojas = () => {
 
       const response = await getAllPoojas();
 
-      console.log("GET POOJAS:", response);
+     
 
       if (response?.success) {
         setPoojas(
@@ -246,10 +246,6 @@ const AdminPoojas = () => {
       images,
     };
 
-    console.log(
-      "POOJA DATA BEING SENT:",
-      poojaData
-    );
 
     try {
       setSaving(true);
@@ -269,10 +265,6 @@ const AdminPoojas = () => {
         );
       }
 
-      console.log(
-        "POOJA SAVE RESPONSE:",
-        response
-      );
 
       if (!response?.success) {
         setError(
@@ -332,11 +324,7 @@ const AdminPoojas = () => {
         id
       );
 
-      console.log(
-        "DELETE POOJA RESPONSE:",
-        response
-      );
-
+     
       if (!response?.success) {
         setError(
           response?.message ||

@@ -83,8 +83,6 @@ function Gallery() {
   const { language } = useLanguage();
   const text = galleryText[language] || galleryText.en;
 
-  console.log("Gallery language:", language, "Home text:", text.home);
-
   // Store the original category key so filtering works in every language.
   const [activeCategory, setActiveCategory] = useState("All");
   const [selectedImage, setSelectedImage] = useState(null);

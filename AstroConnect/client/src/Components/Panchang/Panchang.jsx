@@ -634,8 +634,6 @@ const Panchang = () => {
             }
 
             const data = result.data ?? result;
-            console.log("PANCHANG ACTUAL API DATA:", data);
-
             setPanchang(data.panchang ?? data);
         } catch (err) {
             console.error("Panchang API Error:", err);
