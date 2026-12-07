@@ -31,18 +31,30 @@ const PORT = process.env.PORT || 5000;
 // ==========================================
 
 
+
 const allowedOrigins = [
   "http://localhost:5173",
   process.env.FRONTEND_URL,
 ].filter(Boolean);
 
-app.use(
-  cors({
-    origin: allowedOrigins,
-    methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
-    allowedHeaders: ["Content-Type", "Authorization"],
-  })
-);
+const corsOptions = {
+  origin: (origin, callback) => {
+    const isAllowedVercel =
+      origin &&
+      /^https:\/\/astro-connect-[a-z0-9-]+-astro-connect2\.vercel\.app$/.test(origin);
+
+    if (!origin || allowedOrigins.includes(origin) || isAllowedVercel) {
+      callback(null, true);
+    } else {
+      callback(new Error("Not allowed by CORS"));
+    }
+  },
+  methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
+  allowedHeaders: ["Content-Type", "Authorization"],
+};
+
+app.use(cors(corsOptions));
+
 
 
 app.use(express.json());
@@ -76,7 +88,7 @@ app.use("/api/muhurat", muhuratRoutes);
 
 app.use("/api/kundali", kundaliRoutes);
 
-app.use("/api/astrology",astrologyRoutes);
+app.use("/api/astrology", astrologyRoutes);
 
 app.use("/api/contact", contactRoutes);
 
