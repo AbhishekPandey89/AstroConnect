@@ -1,55 +1,41 @@
+
 import Navbar from "../Components/Navbar/Navbar";
 import VastuConsultation from "../Components/Vastu/VastuConsultation";
+import { useLanguage } from "../context/LanguageContext";
 import "./Vastu.css";
 
 function Vastu() {
+  const { t } = useLanguage();
+
   const services = [
     {
       icon: "🏠",
-      title: "Home Vastu",
-      description:
-        "Get guidance for the placement and arrangement of important spaces in your home.",
+      key: "home",
     },
     {
       icon: "🏢",
-      title: "Office Vastu",
-      description:
-        "Understand traditional Vastu principles for workspaces, cabins, entrances and important areas.",
+      key: "office",
     },
     {
       icon: "📐",
-      title: "Plot Vastu",
-      description:
-        "Get traditional Vastu guidance before planning or constructing your property.",
+      key: "plot",
     },
     {
       icon: "🧭",
-      title: "Direction Analysis",
-      description:
-        "Understand the traditional significance of directions and their use in space planning.",
+      key: "direction",
     },
   ];
 
-  const process = [
-    {
-      number: "01",
-      title: "Share Your Details",
-      description:
-        "Provide your property details and the information required for consultation.",
-    },
-    {
-      number: "02",
-      title: "Consult an Acharya",
-      description:
-        "Discuss your requirements with an experienced AstroConnect Acharya.",
-    },
-    {
-      number: "03",
-      title: "Get Guidance",
-      description:
-        "Receive personalized traditional Vastu guidance based on your consultation.",
-    },
-  ];
+  const process = ["step1", "step2", "step3"];
+
+  const points = ["point1", "point2", "point3"];
+
+  const scrollTo = (id) => {
+    document.getElementById(id)?.scrollIntoView({
+      behavior: "smooth",
+      block: "start",
+    });
+  };
 
   return (
     <>
@@ -59,23 +45,21 @@ function Vastu() {
 
         {/* HERO */}
         <section className="vastu-hero">
-          <div className="vastu-container">
+          <div className="vastu-container vastu-hero-grid">
 
             <div className="vastu-hero-content">
 
               <span className="section-label">
-                ✦ VASTU CONSULTATION
+                ✦ {t("vastu", "heroLabel")}
               </span>
 
               <h1>
-                Create a More
-                <span> Balanced Space</span>
+                {t("vastu", "heroTitle")}
+                <span> {t("vastu", "heroHighlight")}</span>
               </h1>
 
               <p>
-                Explore traditional Vastu guidance for your
-                home, workplace and property with experienced
-                AstroConnect Acharyas.
+                {t("vastu", "heroDescription")}
               </p>
 
               <div className="vastu-hero-actions">
@@ -83,53 +67,59 @@ function Vastu() {
                 <button
                   type="button"
                   className="vastu-primary-btn"
-                  onClick={() =>
-                    document
-                      .getElementById("vastu-services")
-                      ?.scrollIntoView({
-                        behavior: "smooth",
-                      })
-                  }
+                  onClick={() => scrollTo("vastu-services")}
                 >
-                  Explore Vastu Services →
+                  {t("vastu", "exploreServices")} →
                 </button>
 
                 <button
                   type="button"
                   className="vastu-secondary-btn"
-                  onClick={() =>
-                    document
-                      .getElementById("vastu-process")
-                      ?.scrollIntoView({
-                        behavior: "smooth",
-                      })
-                  }
+                  onClick={() => scrollTo("vastu-process")}
                 >
-                  How It Works
+                  {t("vastu", "howItWorks")}
                 </button>
 
+              </div>
+
+              <div className="vastu-hero-trust">
+                <span>✦ {t("vastu", "traditionalWisdom")}</span>
+                <span>✦ {t("vastu", "personalGuidance")}</span>
               </div>
 
             </div>
 
             <div className="vastu-hero-card">
 
-              <div className="vastu-compass">
-                🧭
-              </div>
+              {/* Full Card Background Image */}
+              <img
+                src="/images/vastu-compass-mandala.png"
+                alt="Golden Vastu Compass"
+                className="vastu-card-bg-image"
+              />
 
-              <span>
-                Traditional Vastu Guidance
+              <div className="vastu-card-overlay"></div>
+
+              <div className="vastu-card-decoration vastu-decoration-one"></div>
+              <div className="vastu-card-decoration vastu-decoration-two"></div>
+
+              <span className="vastu-card-label">
+                {t("vastu", "cardLabel")}
               </span>
 
               <strong>
-                Home • Office • Plot
+                {t("vastu", "cardTitle")}
               </strong>
 
               <p>
-                Personalized consultation based on your
-                requirements.
+                {t("vastu", "cardDescription")}
               </p>
+
+              <div className="vastu-card-bottom">
+                <span>✦</span>
+                <span>✦</span>
+                <span>✦</span>
+              </div>
 
             </div>
 
@@ -143,19 +133,16 @@ function Vastu() {
             <div className="vastu-section-heading">
 
               <span className="section-label">
-                ✦ WHY VASTU
+                ✦ {t("vastu", "introLabel")}
               </span>
 
               <h2>
-                Guidance for the
-                <span> Spaces You Live In</span>
+                {t("vastu", "introTitle")}
+                <span> {t("vastu", "introHighlight")}</span>
               </h2>
 
               <p>
-                Vastu consultation focuses on traditional
-                principles related to directions, placement
-                and arrangement of spaces. Explore the area
-                of guidance that matches your requirement.
+                {t("vastu", "introDescription")}
               </p>
 
             </div>
@@ -173,54 +160,52 @@ function Vastu() {
             <div className="vastu-section-heading">
 
               <span className="section-label">
-                ✦ OUR SERVICES
+                ✦ {t("vastu", "servicesLabel")}
               </span>
 
               <h2>
-                Choose Your
-                <span> Vastu Consultation</span>
+                {t("vastu", "servicesTitle")}
+                <span> {t("vastu", "servicesHighlight")}</span>
               </h2>
 
               <p>
-                Select the type of Vastu guidance you are
-                looking for.
+                {t("vastu", "servicesDescription")}
               </p>
 
             </div>
 
             <div className="vastu-services-grid">
 
-              {services.map((service) => (
+              {services.map((service, index) => (
                 <article
                   className="vastu-service-card"
-                  key={service.title}
+                  key={service.key}
+                  style={{ "--card-index": index }}
                 >
 
-                  <div className="vastu-service-icon">
-                    {service.icon}
+                  <div className="vastu-service-top">
+                    <div className="vastu-service-icon">
+                      {service.icon}
+                    </div>
+
+                    <span className="vastu-service-number">
+                      0{index + 1}
+                    </span>
                   </div>
 
                   <h3>
-                    {service.title}
+                    {t(`vastu.services.${service.key}`, "title")}
                   </h3>
 
                   <p>
-                    {service.description}
+                    {t(`vastu.services.${service.key}`, "description")}
                   </p>
 
                   <button
                     type="button"
-                    onClick={() =>
-                      document
-                        .getElementById(
-                          "vastu-consultation"
-                        )
-                        ?.scrollIntoView({
-                          behavior: "smooth",
-                        })
-                    }
+                    onClick={() => scrollTo("vastu-consultation")}
                   >
-                    Consult Now →
+                    {t("vastu", "consultNow")} <span>→</span>
                   </button>
 
                 </article>
@@ -231,7 +216,7 @@ function Vastu() {
           </div>
         </section>
 
-        {/* BENEFITS */}
+        {/* PERSONALIZED GUIDANCE */}
         <section className="vastu-guidance">
           <div className="vastu-container">
 
@@ -240,46 +225,28 @@ function Vastu() {
               <div className="vastu-guidance-content">
 
                 <span className="section-label">
-                  ✦ PERSONALIZED GUIDANCE
+                  ✦ {t("vastu", "guidanceLabel")}
                 </span>
 
                 <h2>
-                  Understand Your Space
-                  <span> With Expert Guidance</span>
+                  {t("vastu", "guidanceTitle")}
+                  <span> {t("vastu", "guidanceHighlight")}</span>
                 </h2>
 
                 <p>
-                  Every property has different requirements.
-                  AstroConnect helps you connect with an
-                  Acharya to discuss your specific space
-                  and questions.
+                  {t("vastu", "guidanceDescription")}
                 </p>
 
                 <div className="vastu-points">
 
-                  <div>
-                    <span>✓</span>
-                    <p>
-                      Discuss your home or workplace
-                      requirements.
-                    </p>
-                  </div>
-
-                  <div>
-                    <span>✓</span>
-                    <p>
-                      Ask questions related to directions
-                      and placement.
-                    </p>
-                  </div>
-
-                  <div>
-                    <span>✓</span>
-                    <p>
-                      Get guidance according to your
-                      consultation.
-                    </p>
-                  </div>
+                  {points.map((point) => (
+                    <div key={point}>
+                      <span>✓</span>
+                      <p>
+                        {t("vastu.points", point)}
+                      </p>
+                    </div>
+                  ))}
 
                 </div>
 
@@ -287,23 +254,28 @@ function Vastu() {
 
               <div className="vastu-highlight-card">
 
+                <div className="vastu-highlight-decoration"></div>
+
                 <div className="vastu-highlight-symbol">
                   ✦
                 </div>
 
+                <span className="vastu-highlight-label">
+                  {t("vastu", "wisdomLabel")}
+                </span>
+
                 <h3>
-                  Traditional Wisdom
+                  {t("vastu", "wisdomTitle")}
                 </h3>
 
                 <p>
-                  Explore Vastu principles with guidance
-                  from experienced practitioners.
+                  {t("vastu", "wisdomDescription")}
                 </p>
 
                 <div className="vastu-highlight-line"></div>
 
                 <small>
-                  AstroConnect Vastu Consultation
+                  {t("vastu", "wisdomFooter")}
                 </small>
 
               </div>
@@ -323,39 +295,42 @@ function Vastu() {
             <div className="vastu-section-heading center">
 
               <span className="section-label">
-                ✦ HOW IT WORKS
+                ✦ {t("vastu", "processLabel")}
               </span>
 
               <h2>
-                Simple Consultation
-                <span> Process</span>
+                {t("vastu", "processTitle")}
+                <span> {t("vastu", "processHighlight")}</span>
               </h2>
 
               <p>
-                Getting Vastu guidance through AstroConnect
-                is simple and straightforward.
+                {t("vastu", "processDescription")}
               </p>
 
             </div>
 
             <div className="vastu-process-grid">
 
-              {process.map((item) => (
+              {process.map((step, index) => (
                 <div
                   className="vastu-process-card"
-                  key={item.number}
+                  key={step}
                 >
 
                   <span className="vastu-process-number">
-                    {item.number}
+                    0{index + 1}
                   </span>
 
+                  <div className="vastu-process-icon">
+                    {["📝", "🙏", "✨"][index]}
+                  </div>
+
                   <h3>
-                    {item.title}
+                    {t(`vastu.process.${step}`, "title")}
                   </h3>
 
                   <p>
-                    {item.description}
+                    {t(`vastu.process.${step}`, "description")}
                   </p>
 
                 </div>
@@ -375,20 +350,18 @@ function Vastu() {
 
             <div className="vastu-cta-card">
 
-              <div>
+              <div className="vastu-cta-content">
 
                 <span className="section-label">
-                  ✦ BEGIN YOUR CONSULTATION
+                  ✦ {t("vastu", "ctaLabel")}
                 </span>
 
                 <h2>
-                  Looking for Vastu Guidance?
+                  {t("vastu", "ctaTitle")}
                 </h2>
 
                 <p>
-                  Connect with an AstroConnect Acharya
-                  and discuss your home, office or
-                  property requirements.
+                  {t("vastu", "ctaDescription")}
                 </p>
 
               </div>
@@ -396,11 +369,10 @@ function Vastu() {
               <button
                 type="button"
                 onClick={() => {
-                  window.location.href =
-                    "/acharyas";
+                  window.location.href = "/acharyas";
                 }}
               >
-                Find an Acharya →
+                {t("vastu", "ctaButton")} →
               </button>
 
             </div>

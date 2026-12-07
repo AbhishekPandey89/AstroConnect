@@ -65,7 +65,28 @@ function Booking() {
   const { t } = useLanguage();
   const { user, token } = useAuth();
 
-  const [service, setService] = useState("");
+  const [service, setService] = useState(() => {
+    const params = new URLSearchParams(window.location.search);
+    const requestedService = params.get("service");
+
+    return services.some((item) => item.key === requestedService)
+      ? requestedService
+      : "";
+  });
+
+  const [consultationTopic, setConsultationTopic] = useState(() => {
+    const params = new URLSearchParams(window.location.search);
+    const topic = params.get("topic");
+
+    const allowedTopics = [
+      "compatibility",
+      "marriageTiming",
+      "kundaliMatching",
+      "doshaGuidance",
+    ];
+
+    return allowedTopics.includes(topic) ? topic : "";
+  });
   const [acharya, setAcharya] = useState("");
   const [date, setDate] = useState("");
   const [time, setTime] = useState("");
@@ -247,6 +268,16 @@ function Booking() {
 
           {/* BOOKING FORM */}
           <form className="booking-form" onSubmit={handleSubmit}>
+            {consultationTopic && (
+              <div className="booking-selected-topic">
+                <span>
+                  {t("booking", "selectedConsultation") ||
+                    "Selected Marriage Consultation"}
+                </span>
+
+                <strong>{t("lagna", consultationTopic)}</strong>
+              </div>
+            )}
 
             {/* STEP 01 */}
             <div className="form-section-title">
@@ -274,6 +305,7 @@ function Booking() {
                   }
                   onClick={() => {
                     setService(item.key);
+                    setConsultationTopic("");
                     clearBookingMessages();
                   }}
                 >

@@ -1,0 +1,520 @@
+
+/* =================================
+   ASTROCONNECT - PREMIUM PANCHANG
+================================= */
+
+.panchang-section {
+  width: 100%;
+  padding: 75px 20px;
+  background: linear-gradient(
+    135deg,
+    #fffaf3 0%,
+    #fff7ec 55%,
+    #ffffff 100%
+  );
+  position: relative;
+  overflow: hidden;
+}
+
+.panchang-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* =================================
+   HEADER
+================================= */
+
+.panchang-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.panchang-label {
+  display: inline-block;
+  padding: 8px 20px;
+  border-radius: 30px;
+  background: #fff0d6;
+  color: #f58200;
+  border: 1px solid #ffd09a;
+  box-shadow: 0 3px 10px rgba(217, 130, 0, 0.08);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+.panchang-header h2 {
+  color: #f58200;
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 800;
+  letter-spacing: -0.7px;
+  margin: 10px 0;
+}
+
+.panchang-header > p {
+  color: #75695e;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.panchang-selected-date {
+  margin-top: 24px;
+  color: #f58200 !important;
+  font-weight: 750;
+  font-size: 16px;
+}
+
+/* =================================
+   DATE AND LOCATION
+================================= */
+
+.panchang-date-location {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin: 30px auto 15px;
+}
+
+.panchang-date-location > div:first-child {
+  width: 292px;
+  min-height: 124px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 14px 16px;
+  background: #ffffff;
+  border: 1px solid #ecd9c4;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(74, 43, 16, 0.04);
+}
+
+.panchang-date-location label {
+  display: block;
+  text-align: left;
+  margin-bottom: 9px;
+  color: #75695e;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.panchang-date-location input {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 12px 15px;
+  border: 1px solid #ecd9c4;
+  border-radius: 9px;
+  background: #ffffff;
+  color: #35180b;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.panchang-date-location input:focus {
+  border-color: #f58200;
+  box-shadow: 0 0 0 3px rgba(217, 130, 0, 0.12);
+}
+
+/* Location Card */
+
+button.panchang-location {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 292px;
+  min-width: 292px;
+  min-height: 124px;
+  box-sizing: border-box;
+  padding: 14px 16px;
+  background: #ffffff;
+  border: 1px solid #ecd9c4;
+  border-radius: 14px;
+  text-align: left;
+  font-family: inherit;
+  color: #35180b;
+  cursor: pointer;
+  position: relative;
+  box-shadow: 0 3px 12px rgba(74, 43, 16, 0.04);
+  transition: all 0.25s ease;
+}
+
+button.panchang-location:hover {
+  border-color: #f58200;
+  background: #fffaf2;
+  transform: translateY(-3px);
+  box-shadow: 0 7px 18px rgba(217, 130, 0, 0.12);
+}
+
+button.panchang-location:focus-visible {
+  outline: 3px solid rgba(217, 130, 0, 0.25);
+  outline-offset: 3px;
+}
+
+.panchang-location-pin {
+  flex-shrink: 0;
+  font-size: 23px;
+}
+
+.panchang-location-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.panchang-location-info small,
+.panchang-location small {
+  display: block;
+  color: #927b69;
+  font-size: 11px;
+  margin-bottom: 3px;
+}
+
+.panchang-location-info strong,
+.panchang-location strong {
+  display: block;
+  color: #f58200;
+  font-size: 14px;
+}
+
+.panchang-coordinates {
+  display: block;
+  margin-top: 4px;
+  color: #927b69;
+  font-size: 11px;
+}
+
+.panchang-location-action {
+  display: block;
+  margin-top: 6px;
+  color: #f58200 !important;
+  font-size: 10px !important;
+  font-weight: 650;
+}
+
+.panchang-location-refresh {
+  flex-shrink: 0;
+  color: #f58200;
+  font-size: 21px;
+  font-weight: 700;
+  transition: transform 0.3s ease;
+}
+
+button.panchang-location:hover .panchang-location-refresh {
+  transform: rotate(90deg);
+}
+
+.panchang-location-message {
+  color: #f58200 !important;
+  font-size: 13px !important;
+  font-weight: 600;
+}
+
+/* =================================
+   MAIN PANCHANG CARDS
+================================= */
+
+.panchang-main-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 35px;
+}
+
+.panchang-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 115px;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #eadfce;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(74, 43, 16, 0.06);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.panchang-card:hover {
+  transform: translateY(-5px);
+  border-color: #ffc078;
+  box-shadow: 0 10px 25px rgba(217, 130, 0, 0.10);
+}
+
+.panchang-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 13px;
+  background: #fff1dc;
+  font-size: 25px;
+}
+
+.panchang-card-content {
+  min-width: 0;
+}
+
+.panchang-card-content p {
+  color: #927b69;
+  font-size: 13px;
+  margin: 0 0 7px;
+}
+
+.panchang-card-content h3 {
+  color: #35180b;
+  font-size: 17px;
+  font-weight: 750;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+/* =================================
+   DETAILS SECTIONS
+================================= */
+
+.panchang-details {
+  margin-top: 30px;
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid #eadfce;
+  border-radius: 18px;
+  box-shadow: 0 5px 20px rgba(74, 43, 16, 0.06);
+}
+
+.panchang-details > h3 {
+  color: #f58200;
+  font-size: 21px;
+  font-weight: 800;
+  margin: 0 0 22px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #ffdfb8;
+}
+
+.panchang-details-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.panchang-detail-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 85px;
+  padding: 15px;
+  background: #fffaf2;
+  border: 1px solid #ecd9c4;
+  border-radius: 12px;
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.panchang-detail-card:hover {
+  background: #fff1df;
+  border-color: #e6b77e;
+  transform: translateY(-3px);
+}
+
+.panchang-detail-card > span {
+  flex-shrink: 0;
+  font-size: 25px;
+}
+
+.panchang-detail-card p {
+  color: #927b69;
+  font-size: 12px;
+  margin: 0 0 6px;
+}
+
+.panchang-detail-card strong {
+  display: block;
+  color: #35180b;
+  font-size: 14px;
+  font-weight: 750;
+  overflow-wrap: anywhere;
+  line-height: 1.5;
+}
+
+/* =================================
+   LOADING AND ERROR
+================================= */
+
+.panchang-state {
+  text-align: center;
+  padding: 55px 20px;
+  background: #ffffff;
+  border: 1px solid #eadfce;
+  border-radius: 16px;
+  color: #80552e;
+}
+
+.panchang-loader {
+  width: 42px;
+  height: 42px;
+  margin: 0 auto 15px;
+  border: 4px solid #f2dfc5;
+  border-top-color: #f58200;
+  border-radius: 50%;
+  animation: panchangSpin 0.8s linear infinite;
+}
+
+@keyframes panchangSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.panchang-error {
+  color: #a33b2d;
+}
+
+.panchang-error button {
+  margin-top: 12px;
+  padding: 11px 25px;
+  background: #f58200;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.panchang-error button:hover {
+  background: #b96c00;
+}
+
+/* =================================
+   TABLET
+================================= */
+
+@media (max-width: 992px) {
+  .panchang-main-grid,
+  .panchang-details-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .panchang-section {
+    padding: 60px 18px;
+  }
+}
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 576px) {
+  .panchang-section {
+    padding: 45px 14px;
+  }
+
+  .panchang-header {
+    margin-bottom: 28px;
+  }
+
+  .panchang-header h2 {
+    font-size: 27px;
+  }
+
+  .panchang-header > p {
+    font-size: 13px;
+  }
+
+  .panchang-date-location {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 13px;
+  }
+
+  .panchang-date-location > div:first-child,
+  button.panchang-location {
+    width: 100%;
+    min-width: 0;
+    min-height: 110px;
+  }
+
+  .panchang-main-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .panchang-card {
+    min-height: 100px;
+    padding: 12px;
+    gap: 9px;
+  }
+
+  .panchang-card-icon {
+    width: 36px;
+    height: 36px;
+    font-size: 20px;
+  }
+
+  .panchang-card-content p {
+    font-size: 11px;
+  }
+
+  .panchang-card-content h3 {
+    font-size: 14px;
+  }
+
+  .panchang-details {
+    padding: 18px 13px;
+    margin-top: 20px;
+  }
+
+  .panchang-details > h3 {
+    font-size: 18px;
+  }
+
+  .panchang-details-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .panchang-detail-card {
+    min-height: 80px;
+    padding: 10px;
+    gap: 8px;
+  }
+
+  .panchang-detail-card > span {
+    font-size: 20px;
+  }
+
+  .panchang-detail-card p {
+    font-size: 10px;
+  }
+
+  .panchang-detail-card strong {
+    font-size: 12px;
+  }
+
+  .panchang-selected-date {
+    font-size: 14px;
+  }
+}
+
+/* =================================
+   SMALL MOBILE
+================================= */
+
+@media (max-width: 360px) {
+  .panchang-main-grid,
+  .panchang-details-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -489,3 +489,25 @@
     grid-template-columns: 1fr;
   }
 }
+/* Selected Marriage Consultation */
+
+.booking-selected-topic {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-bottom: 24px;
+  padding: 16px 18px;
+  border: 1px solid #f1d5ad;
+  border-radius: 12px;
+  background: #fff8ed;
+}
+
+.booking-selected-topic span {
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.booking-selected-topic strong {
+  color: var(--primary);
+  font-size: 16px;
+}

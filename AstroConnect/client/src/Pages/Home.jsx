@@ -1,5 +1,6 @@
 import Navbar from "../Components/Navbar/Navbar";
 import Hero from "../Components/Hero/Hero";
+import Panchang from "../Components/Panchang/Panchang";
 import Services from "../Components/Services/Services";
 import Acharyas from "../Components/Acharyas/Acharyas";
 import HowItWorks from "../Components/HowItWorks/HowItWorks";
@@ -26,6 +27,10 @@ function Home() {
         />
         <section id="home">
           <Hero />
+        </section>
+
+        <section id="daily-panchang">
+          <Panchang />
         </section>
 
         <section id="about">

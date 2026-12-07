@@ -1231,6 +1231,492 @@ const translations = {
 
     },
 
+
+    // =====================================================
+    // JYOTISH
+    // =====================================================
+    jyotish: {
+      label: "Vedic Jyotish",
+
+      heroTitle: "Discover the Guidance",
+      heroHighlight: "Written in the Stars",
+      heroDescription:
+        "Explore your birth chart and understand the traditional wisdom of Vedic astrology with personalized guidance from experienced Acharyas.",
+      bookButton: "Book Consultation",
+      exploreButton: "Explore Services",
+
+      consultations: "Consultations",
+      acharyas: "Acharyas",
+      rating: "Client Rating",
+
+      chartTitle: "Guidance Written in the Stars",
+      chartSubtitle: "Ancient wisdom, modern connection.",
+
+      introLabel: "Vedic Wisdom",
+      introTitle: "Understand the Ancient Wisdom of Jyotish",
+      introHighlight: "and Connect It to Your Life",
+      introDescription:
+        "Vedic Jyotish is a traditional system based on the study of planets, constellations and birth charts. AstroConnect connects you with experienced Acharyas to help you better understand different aspects of your life.",
+
+      servicesLabel: "Our Jyotish Services",
+      servicesTitle: "Personalized Guidance",
+      servicesHighlight: "for Every Chapter of Your Life",
+      servicesDescription:
+        "Choose Jyotish services according to your needs and receive consultations from experienced Acharyas.",
+
+      birthChart: {
+        title: "Birth Chart Reading",
+        description:
+          "Understand your birth chart, planetary positions and astrological combinations."
+      },
+
+      lifeGuidance: {
+        title: "Life Guidance",
+        description:
+          "Receive astrological guidance for important life decisions and personal questions."
+      },
+
+      planetary: {
+        title: "Planetary Guidance",
+        description:
+          "Understand planetary positions and their traditional astrological significance."
+      },
+
+      career: {
+        title: "Career Astrology",
+        description:
+          "Get consultation for questions related to your career, job, business and professional life."
+      },
+
+      relationship: {
+        title: "Relationship Guidance",
+        description:
+          "Receive personalized astrological guidance for questions about love, marriage and relationships."
+      },
+
+      personal: {
+        title: "Personal Consultation",
+        description:
+          "Consult an experienced Acharya about your specific questions and personal circumstances."
+      },
+
+      consultAcharya: "Consult an Acharya",
+
+      processLabel: "Simple Process",
+      processTitle: "Your Consultation in",
+      processHighlight: "Four Easy Steps",
+
+      step1: {
+        title: "Choose a Service",
+        description: "Select a Jyotish service according to your needs."
+      },
+
+      step2: {
+        title: "Select an Acharya",
+        description: "Choose an Acharya based on experience and expertise."
+      },
+
+      step3: {
+        title: "Book Your Session",
+        description: "Choose a date and time that suits your schedule."
+      },
+
+      step4: {
+        title: "Receive Guidance",
+        description: "Connect with your Acharya and discuss your questions."
+      },
+
+      benefitsLabel: "Why Choose AstroConnect",
+      benefitsTitle: "Move Forward with",
+      benefitsHighlight: "Trusted Guidance",
+      benefitsDescription:
+        "Our goal is to bring traditional astrological wisdom to you through a convenient and reliable digital experience.",
+
+      benefit1: {
+        title: "Experienced Acharyas",
+        description: "Connect with experienced experts in different fields of astrology."
+      },
+
+      benefit2: {
+        title: "Personalized Consultation",
+        description: "Receive guidance according to your needs and questions."
+      },
+
+      benefit3: {
+        title: "Authentic Vedic Wisdom",
+        description: "Guidance based on traditional Vedic astrology principles."
+      },
+
+      benefit4: {
+        title: "Easy Booking",
+        description: "Choose an Acharya and consultation time at your convenience."
+      },
+
+      benefit5: {
+        title: "Multilingual Experience",
+        description: "Use AstroConnect in your preferred language."
+      },
+
+      benefit6: {
+        title: "Convenient Digital Platform",
+        description: "Explore Jyotish services and Acharyas in one place."
+      },
+
+      meetAcharyas: "Meet Our Acharyas",
+
+      ctaLabel: "Begin Your Jyotish Journey",
+      ctaTitle: "Would You Like to Understand",
+      ctaHighlight: "Your Life Better?",
+      ctaDescription:
+        "Connect with experienced Acharyas and receive personalized astrological guidance for your important questions.",
+      ctaButton: "Book Consultation"
+    },
+
+    // =====================================================
+    // VASTU
+    // =====================================================
+
+    vastu: {
+      heroLabel: "VASTU CONSULTATION",
+      heroTitle: "Create a More",
+      heroHighlight: "Balanced Space",
+      heroDescription: "Explore traditional Vastu guidance for your home, workplace and property with experienced AstroConnect Acharyas.",
+      exploreServices: "Explore Vastu Services",
+      howItWorks: "How It Works",
+      traditionalWisdom: "Traditional Wisdom",
+      personalGuidance: "Personalized Guidance",
+
+      cardLabel: "Traditional Vastu Guidance",
+      cardTitle: "Home • Office • Plot",
+      cardDescription: "Personalized consultation based on your requirements.",
+
+      introLabel: "WHY VASTU",
+      introTitle: "Guidance for the",
+      introHighlight: "Spaces You Live In",
+      introDescription: "Vastu consultation focuses on traditional principles related to directions, placement and arrangement of spaces. Explore the area of guidance that matches your requirement.",
+
+      servicesLabel: "OUR SERVICES",
+      servicesTitle: "Choose Your",
+      servicesHighlight: "Vastu Consultation",
+      servicesDescription: "Select the type of Vastu guidance you are looking for.",
+      consultNow: "Consult Now",
+
+      services: {
+        home: {
+          title: "Home Vastu",
+          description: "Get guidance for the placement and arrangement of important spaces in your home."
+        },
+        office: {
+          title: "Office Vastu",
+          description: "Understand traditional Vastu principles for workspaces, cabins, entrances and important areas."
+        },
+        plot: {
+          title: "Plot Vastu",
+          description: "Get traditional Vastu guidance before planning or constructing your property."
+        },
+        direction: {
+          title: "Direction Analysis",
+          description: "Understand the traditional significance of directions and their use in space planning."
+        }
+      },
+
+      guidanceLabel: "PERSONALIZED GUIDANCE",
+      guidanceTitle: "Understand Your Space",
+      guidanceHighlight: "With Expert Guidance",
+      guidanceDescription: "Every property has different requirements. AstroConnect helps you connect with an Acharya to discuss your specific space and questions.",
+
+      points: {
+        point1: "Discuss your home or workplace requirements.",
+        point2: "Ask questions related to directions and placement.",
+        point3: "Get guidance according to your consultation."
+      },
+
+      wisdomLabel: "TIMELESS KNOWLEDGE",
+      wisdomTitle: "Traditional Wisdom",
+      wisdomDescription: "Explore Vastu principles with guidance from experienced practitioners.",
+      wisdomFooter: "AstroConnect Vastu Consultation",
+
+      processLabel: "HOW IT WORKS",
+      processTitle: "Simple Consultation",
+      processHighlight: "Process",
+      processDescription: "Getting Vastu guidance through AstroConnect is simple and straightforward.",
+
+      process: {
+        step1: {
+          title: "Share Your Details",
+          description: "Provide your property details and the information required for consultation."
+        },
+        step2: {
+          title: "Consult an Acharya",
+          description: "Discuss your requirements with an experienced AstroConnect Acharya."
+        },
+        step3: {
+          title: "Get Guidance",
+          description: "Receive personalized traditional Vastu guidance based on your consultation."
+        }
+      },
+
+      ctaLabel: "BEGIN YOUR CONSULTATION",
+      ctaTitle: "Looking for Vastu Guidance?",
+      ctaDescription: "Connect with an AstroConnect Acharya and discuss your home, office or property requirements.",
+      ctaButton: "Find an Acharya"
+    },
+
+
+    vastuConsultation: {
+      label: "VASTU CONSULTATION",
+      headingStart: "Get Personalised",
+      headingHighlight: " Vastu Guidance",
+      description: "Share your property details and our Vastu experts will help you understand the energy and direction of your space.",
+      propertyType: "Property Type",
+      selectPropertyType: "Select Property Type",
+      home: "Home",
+      office: "Office",
+      shop: "Shop / Business",
+      plot: "Plot",
+      factory: "Factory",
+      propertySize: "Property Size",
+      sizePlaceholder: "e.g. 30 × 50 ft",
+      location: "Property Location",
+      locationPlaceholder: "Enter city / location",
+      facing: "Property Facing",
+      selectDirection: "Select Direction",
+      north: "North",
+      south: "South",
+      east: "East",
+      west: "West",
+      northEast: "North-East",
+      northWest: "North-West",
+      southEast: "South-East",
+      southWest: "South-West",
+      name: "Your Name",
+      namePlaceholder: "Enter your name",
+      phone: "Phone Number",
+      phonePlaceholder: "Enter phone number",
+      email: "Email Address",
+      emailPlaceholder: "Enter your email",
+      concern: "Tell Us About Your Vastu Concern",
+      concernPlaceholder: "Describe your Vastu concern, property issue or what you would like guidance about...",
+      privacy: "Your information is kept private.",
+      submitting: "Submitting...",
+      submitButton: "Request Consultation →",
+      submitError: "Unable to submit consultation request. Please try again.",
+      successTitle: "Consultation Request Received",
+      successDescription: "Thank you for sharing your details. Our Vastu expert will contact you soon.",
+      submitAnother: "Submit Another Request"
+    },
+
+
+
+    numerology: {
+      label: "THE POWER OF NUMBERS",
+      heroTitle: "Discover the",
+      heroTitleHighlight: "Power of Numbers",
+      heroDescription:
+        "Explore how numbers connected to your birth date can offer insights into your personality, strengths and life journey.",
+      consultButton: "Consult an Expert",
+      exploreButton: "Explore Numbers",
+      trustedTitle: "Traditional Numerology Guidance",
+      trustedText: "Understand the meaning behind your numbers",
+      coreNumber: "LIFE PATH NUMBER",
+
+      introLabel: "UNDERSTANDING NUMEROLOGY",
+      introTitle: "Numbers That",
+      introTitleHighlight: "Tell Your Story",
+      introText1:
+        "Numerology is a traditional practice that studies the symbolic meaning of numbers and their connection with human life.",
+      introText2:
+        "With guidance from experienced Acharyas, explore number-based insights related to your personality, relationships, career and personal growth.",
+
+      numbersLabel: "THE NINE NUMBERS",
+      numbersTitle: "Explore the Meaning of",
+      numbersTitleHighlight: "Numbers 1 to 9",
+      numbersDescription:
+        "Each number carries a unique traditional symbolism and interpretation.",
+
+      numbers: {
+        one: {
+          title: "Leadership",
+          description: "Represents independence, confidence and new beginnings."
+        },
+        two: {
+          title: "Harmony",
+          description: "Symbolises cooperation, sensitivity and emotional balance."
+        },
+        three: {
+          title: "Creativity",
+          description: "Associated with expression, optimism and imagination."
+        },
+        four: {
+          title: "Stability",
+          description: "Represents discipline, practicality and a strong foundation."
+        },
+        five: {
+          title: "Freedom",
+          description: "Symbolises adaptability, curiosity and new experiences."
+        },
+        six: {
+          title: "Responsibility",
+          description: "Associated with care, family and harmonious relationships."
+        },
+        seven: {
+          title: "Wisdom",
+          description: "Represents reflection, learning and spiritual exploration."
+        },
+        eight: {
+          title: "Achievement",
+          description: "Associated with ambition, organisation and material goals."
+        },
+        nine: {
+          title: "Compassion",
+          description: "Symbolises generosity, understanding and humanitarian values."
+        }
+      },
+
+      guidanceLabel: "PERSONAL LIFE INSIGHTS",
+      guidanceTitle: "Guidance for",
+      guidanceTitleHighlight: "Every Life Path",
+      guidanceDescription:
+        "Explore traditional numerology interpretations across important areas of life.",
+
+      guidance: {
+        career: {
+          title: "Career & Profession",
+          description: "Explore number-based perspectives on professional strengths and career direction."
+        },
+        relationships: {
+          title: "Love & Relationships",
+          description: "Understand traditional numerology perspectives on relationships and compatibility."
+        },
+        finance: {
+          title: "Finance & Prosperity",
+          description: "Explore symbolic number interpretations related to financial goals and stability."
+        },
+        personal: {
+          title: "Personal Growth",
+          description: "Discover insights for self-awareness, confidence and personal development."
+        }
+      },
+
+      processLabel: "YOUR CONSULTATION",
+      processTitle: "How It",
+      processTitleHighlight: "Works",
+
+      process: {
+        stepOneTitle: "Share Your Details",
+        stepOneText: "Provide your name and date of birth for the numerology consultation.",
+        stepTwoTitle: "Number Analysis",
+        stepTwoText: "An Acharya studies the relevant numbers using traditional numerology methods.",
+        stepThreeTitle: "Get Personal Guidance",
+        stepThreeText: "Receive explanations and guidance based on your consultation."
+      },
+
+      ctaLabel: "BEGIN YOUR JOURNEY",
+      ctaTitle: "Discover What Your",
+      ctaTitleHighlight: "Numbers Reveal",
+      ctaDescription:
+        "Connect with an experienced Acharya for personalised numerology guidance.",
+      ctaButton: "Book a Consultation"
+    },
+
+
+    tarot: {
+      heroLabel: "TAROT GUIDANCE",
+      heroTitle: "Discover the",
+      heroHighlight: " Messages Within",
+      heroDescription:
+        "Explore tarot guidance with experienced readers and gain deeper insight into love, career, relationships and life's important decisions.",
+      bookButton: "Get a Tarot Reading",
+      exploreButton: "Explore Readings",
+      trustOne: "Experienced Readers",
+      trustTwo: "Private Sessions",
+      trustThree: "Hindi · English · Kannada",
+
+      servicesLabel: "TAROT READINGS",
+      servicesTitle: "Guidance for",
+      servicesHighlight: " Every Question",
+      servicesDescription:
+        "Choose the type of tarot guidance that matches what you want to understand better.",
+      exploreReading: "Explore Reading",
+
+      services: {
+        reading: {
+          title: "Tarot Reading",
+          description:
+            "Get meaningful insights about your current situation, relationships and personal journey."
+        },
+        love: {
+          title: "Love & Relationship",
+          description:
+            "Explore relationship questions and understand the energies surrounding your love life."
+        },
+        career: {
+          title: "Career & Finance",
+          description:
+            "Gain guidance around career decisions, opportunities and financial situations."
+        },
+        future: {
+          title: "Future Guidance",
+          description:
+            "Discover possible paths and receive spiritual guidance for important life decisions."
+        }
+      },
+
+      processLabel: "SIMPLE PROCESS",
+      processTitle: "Your Reading in",
+      processHighlight: " 3 Steps",
+
+      process: {
+        one: {
+          title: "Choose Your Reading",
+          description:
+            "Select the type of guidance you are looking for."
+        },
+        two: {
+          title: "Connect With a Reader",
+          description:
+            "Choose an available tarot reader and your preferred consultation mode."
+        },
+        three: {
+          title: "Receive Guidance",
+          description:
+            "Discuss your questions and receive your personalized tarot reading."
+        }
+      },
+
+      symbolsLabel: "TAROT SYMBOLISM",
+      symbolsTitle: "Every Card Has a",
+      symbolsHighlight: " Story",
+      symbolsDescription:
+        "Tarot cards use symbols and imagery to help explore emotions, possibilities and perspectives.",
+
+      symbols: {
+        sun: {
+          title: "The Sun",
+          description:
+            "Positive energy, clarity and new opportunities."
+        },
+        moon: {
+          title: "The Moon",
+          description:
+            "Intuition, emotions and things that need deeper understanding."
+        },
+        star: {
+          title: "The Star",
+          description:
+            "Hope, inspiration and renewed confidence."
+        }
+      },
+
+      ctaLabel: "READY TO EXPLORE?",
+      ctaTitle: "Ask Your Question.",
+      ctaHighlight: " Discover Your Path.",
+      ctaDescription:
+        "Connect with an experienced tarot reader and begin your personalized session.",
+      ctaButton: "Book Tarot Consultation"
+    },
+
+
     //======================================================
     // FOOTER
     //======================================================
@@ -2428,6 +2914,426 @@ const translations = {
 
     },
 
+    // =====================================================
+    // JYOTISH
+    // =====================================================
+    jyotish: {
+      label: "वैदिक ज्योतिष",
+      heroTitle: "अपने जीवन को",
+      heroHighlight: "ज्योतिष के माध्यम से समझें",
+      heroDescription:
+        "वैदिक ज्योतिष के प्राचीन ज्ञान और अनुभवी आचार्यों के मार्गदर्शन से अपने जीवन, करियर, रिश्तों और भविष्य से जुड़े प्रश्नों पर व्यक्तिगत परामर्श प्राप्त करें।",
+      bookButton: "परामर्श बुक करें",
+      exploreButton: "सेवाएँ देखें",
+
+      consultations: "परामर्श",
+      acharyas: "आचार्य",
+      rating: "ग्राहक रेटिंग",
+
+      chartTitle: "सितारों में लिखा मार्गदर्शन",
+      chartSubtitle: "प्राचीन ज्ञान, आधुनिक जुड़ाव।",
+
+      introLabel: "वैदिक ज्ञान",
+      introTitle: "ज्योतिष के प्राचीन ज्ञान को",
+      introHighlight: "अपने जीवन से जोड़ें",
+      introDescription:
+        "वैदिक ज्योतिष ग्रहों, नक्षत्रों और जन्म कुंडली के अध्ययन पर आधारित एक पारंपरिक पद्धति है। AstroConnect आपको अनुभवी आचार्यों से जोड़ता है, ताकि आप अपने जीवन के विभिन्न पहलुओं को बेहतर ढंग से समझ सकें।",
+
+      servicesLabel: "हमारी ज्योतिष सेवाएँ",
+      servicesTitle: "आपके जीवन के हर पहलू के लिए",
+      servicesHighlight: "व्यक्तिगत मार्गदर्शन",
+      servicesDescription:
+        "अपनी आवश्यकताओं के अनुसार ज्योतिष सेवाएँ चुनें और अनुभवी आचार्यों से परामर्श प्राप्त करें।",
+
+      birthChart: {
+        title: "जन्म कुंडली विश्लेषण",
+        description: "अपनी जन्म कुंडली, ग्रहों की स्थिति और ज्योतिषीय योगों को समझें।"
+      },
+      lifeGuidance: {
+        title: "जीवन मार्गदर्शन",
+        description: "जीवन के महत्वपूर्ण निर्णयों और व्यक्तिगत सवालों पर ज्योतिषीय मार्गदर्शन प्राप्त करें।"
+      },
+      planetary: {
+        title: "ग्रहों का मार्गदर्शन",
+        description: "ग्रहों की स्थिति और उनके पारंपरिक ज्योतिषीय महत्व को समझें।"
+      },
+      career: {
+        title: "करियर ज्योतिष",
+        description: "करियर, नौकरी, व्यवसाय और पेशेवर जीवन से जुड़े प्रश्नों पर परामर्श प्राप्त करें।"
+      },
+      relationship: {
+        title: "रिश्तों का मार्गदर्शन",
+        description: "प्रेम, विवाह और रिश्तों से जुड़े सवालों पर व्यक्तिगत ज्योतिषीय मार्गदर्शन प्राप्त करें।"
+      },
+      personal: {
+        title: "व्यक्तिगत परामर्श",
+        description: "अपने विशेष प्रश्नों और परिस्थितियों के अनुसार अनुभवी आचार्य से परामर्श लें।"
+      },
+
+      consultAcharya: "आचार्य से परामर्श लें",
+
+      processLabel: "सरल प्रक्रिया",
+      processTitle: "परामर्श के",
+      processHighlight: "चार आसान चरण",
+
+      step1: {
+        title: "सेवा चुनें",
+        description: "अपनी आवश्यकता के अनुसार ज्योतिष सेवा चुनें।"
+      },
+      step2: {
+        title: "आचार्य चुनें",
+        description: "अनुभव और विशेषज्ञता के आधार पर आचार्य का चयन करें।"
+      },
+      step3: {
+        title: "सत्र बुक करें",
+        description: "अपनी सुविधानुसार तारीख और समय चुनें।"
+      },
+      step4: {
+        title: "मार्गदर्शन प्राप्त करें",
+        description: "आचार्य से जुड़ें और अपने सवालों पर चर्चा करें।"
+      },
+
+      benefitsLabel: "AstroConnect क्यों चुनें",
+      benefitsTitle: "विश्वसनीय मार्गदर्शन के साथ",
+      benefitsHighlight: "आगे बढ़ें",
+      benefitsDescription:
+        "हमारा उद्देश्य पारंपरिक ज्योतिषीय ज्ञान को एक सुविधाजनक और विश्वसनीय डिजिटल अनुभव के माध्यम से आप तक पहुँचाना है।",
+
+      benefit1: {
+        title: "अनुभवी आचार्य",
+        description: "विभिन्न ज्योतिषीय क्षेत्रों के अनुभवी विशेषज्ञों से जुड़ें।"
+      },
+      benefit2: {
+        title: "व्यक्तिगत परामर्श",
+        description: "अपनी आवश्यकताओं और प्रश्नों के अनुसार मार्गदर्शन प्राप्त करें।"
+      },
+      benefit3: {
+        title: "प्रामाणिक वैदिक ज्ञान",
+        description: "पारंपरिक वैदिक ज्योतिषीय सिद्धांतों पर आधारित मार्गदर्शन।"
+      },
+      benefit4: {
+        title: "आसान बुकिंग",
+        description: "अपनी सुविधानुसार आचार्य और परामर्श का समय चुनें।"
+      },
+      benefit5: {
+        title: "बहुभाषी अनुभव",
+        description: "अपनी पसंदीदा भाषा में AstroConnect का उपयोग करें।"
+      },
+      benefit6: {
+        title: "सुविधाजनक डिजिटल प्लेटफ़ॉर्म",
+        description: "एक ही स्थान पर ज्योतिष सेवाओं और आचार्यों की जानकारी प्राप्त करें।"
+      },
+
+      meetAcharyas: "हमारे आचार्यों से मिलें",
+
+      ctaLabel: "अपनी ज्योतिषीय यात्रा शुरू करें",
+      ctaTitle: "क्या आप अपने जीवन को",
+      ctaHighlight: "बेहतर समझना चाहते हैं?",
+      ctaDescription:
+        "अनुभवी आचार्यों से जुड़ें और अपने महत्वपूर्ण सवालों पर व्यक्तिगत ज्योतिषीय मार्गदर्शन प्राप्त करें।",
+      ctaButton: "परामर्श बुक करें"
+    },
+
+    // =====================================================
+    // VASTU
+    // =====================================================
+
+
+    vastu: {
+      heroLabel: "वास्तु परामर्श",
+      heroTitle: "बनाएँ एक",
+      heroHighlight: "संतुलित वातावरण",
+      heroDescription: "अपने घर, कार्यस्थल और संपत्ति के लिए अनुभवी AstroConnect आचार्यों से पारंपरिक वास्तु मार्गदर्शन प्राप्त करें।",
+      exploreServices: "वास्तु सेवाएँ देखें",
+      howItWorks: "यह कैसे काम करता है",
+      traditionalWisdom: "पारंपरिक ज्ञान",
+      personalGuidance: "व्यक्तिगत मार्गदर्शन",
+
+      cardLabel: "पारंपरिक वास्तु मार्गदर्शन",
+      cardTitle: "घर • ऑफिस • प्लॉट",
+      cardDescription: "आपकी आवश्यकताओं के अनुसार व्यक्तिगत परामर्श।",
+
+      introLabel: "वास्तु क्यों चुनें",
+      introTitle: "आपके रहने के",
+      introHighlight: "स्थान के लिए मार्गदर्शन",
+      introDescription: "वास्तु परामर्श में दिशाओं, स्थानों की स्थिति और उनके पारंपरिक विन्यास से जुड़े सिद्धांतों का मार्गदर्शन दिया जाता है। अपनी आवश्यकता के अनुसार परामर्श चुनें।",
+
+      servicesLabel: "हमारी सेवाएँ",
+      servicesTitle: "चुनें अपना",
+      servicesHighlight: "वास्तु परामर्श",
+      servicesDescription: "अपनी आवश्यकता के अनुसार वास्तु मार्गदर्शन का प्रकार चुनें।",
+      consultNow: "अभी परामर्श लें",
+
+      services: {
+        home: {
+          title: "घर का वास्तु",
+          description: "अपने घर के महत्वपूर्ण स्थानों की सही स्थिति और व्यवस्था के लिए मार्गदर्शन प्राप्त करें।"
+        },
+        office: {
+          title: "ऑफिस का वास्तु",
+          description: "कार्यस्थल, केबिन, प्रवेश द्वार और महत्वपूर्ण क्षेत्रों से जुड़े पारंपरिक वास्तु सिद्धांत समझें।"
+        },
+        plot: {
+          title: "प्लॉट का वास्तु",
+          description: "अपनी संपत्ति की योजना बनाने या निर्माण शुरू करने से पहले पारंपरिक वास्तु मार्गदर्शन प्राप्त करें।"
+        },
+        direction: {
+          title: "दिशा विश्लेषण",
+          description: "दिशाओं के पारंपरिक महत्व और स्थान की योजना में उनके उपयोग को समझें।"
+        }
+      },
+
+      guidanceLabel: "व्यक्तिगत मार्गदर्शन",
+      guidanceTitle: "अपने स्थान को समझें",
+      guidanceHighlight: "विशेषज्ञ मार्गदर्शन के साथ",
+      guidanceDescription: "हर संपत्ति की आवश्यकताएँ अलग होती हैं। AstroConnect आपको अपने स्थान और सवालों पर चर्चा करने के लिए आचार्य से जुड़ने में सहायता करता है।",
+
+      points: {
+        point1: "अपने घर या कार्यस्थल की आवश्यकताओं पर चर्चा करें।",
+        point2: "दिशाओं और स्थानों की स्थिति से जुड़े प्रश्न पूछें।",
+        point3: "अपने परामर्श के अनुसार व्यक्तिगत मार्गदर्शन प्राप्त करें।"
+      },
+
+      wisdomLabel: "शाश्वत ज्ञान",
+      wisdomTitle: "पारंपरिक वास्तु ज्ञान",
+      wisdomDescription: "अनुभवी वास्तु विशेषज्ञों के मार्गदर्शन में पारंपरिक वास्तु सिद्धांतों को समझें।",
+      wisdomFooter: "AstroConnect वास्तु परामर्श",
+
+      processLabel: "यह कैसे काम करता है",
+      processTitle: "सरल परामर्श",
+      processHighlight: "प्रक्रिया",
+      processDescription: "AstroConnect के माध्यम से वास्तु मार्गदर्शन प्राप्त करना आसान और सरल है।",
+
+      process: {
+        step1: {
+          title: "अपनी जानकारी साझा करें",
+          description: "अपनी संपत्ति का विवरण और परामर्श के लिए आवश्यक जानकारी दें।"
+        },
+        step2: {
+          title: "आचार्य से परामर्श करें",
+          description: "अनुभवी AstroConnect आचार्य के साथ अपनी आवश्यकताओं पर चर्चा करें।"
+        },
+        step3: {
+          title: "मार्गदर्शन प्राप्त करें",
+          description: "अपने परामर्श के आधार पर व्यक्तिगत पारंपरिक वास्तु मार्गदर्शन प्राप्त करें।"
+        }
+      },
+
+      ctaLabel: "अपना परामर्श शुरू करें",
+      ctaTitle: "क्या आप वास्तु मार्गदर्शन चाहते हैं?",
+      ctaDescription: "AstroConnect आचार्य से जुड़ें और अपने घर, ऑफिस या संपत्ति से जुड़ी आवश्यकताओं पर चर्चा करें।",
+      ctaButton: "आचार्य खोजें"
+    },
+
+
+    numerology: {
+      label: "अंकों की शक्ति",
+      heroTitle: "जानिए",
+      heroTitleHighlight: "अंकों का महत्व",
+      heroDescription:
+        "जानें कि आपकी जन्मतिथि से जुड़े अंक आपके व्यक्तित्व, खूबियों और जीवन की यात्रा के बारे में क्या संकेत देते हैं।",
+      consultButton: "विशेषज्ञ से परामर्श लें",
+      exploreButton: "अंक देखें",
+      trustedTitle: "पारंपरिक अंक ज्योतिष मार्गदर्शन",
+      trustedText: "अपने अंकों का महत्व समझें",
+      coreNumber: "मूलांक",
+
+      introLabel: "अंक ज्योतिष को समझें",
+      introTitle: "अंक बताते हैं",
+      introTitleHighlight: "आपकी जीवन कहानी",
+      introText1:
+        "अंक ज्योतिष एक पारंपरिक पद्धति है, जिसमें अंकों के प्रतीकात्मक अर्थ और मानव जीवन से उनके संबंध का अध्ययन किया जाता है।",
+      introText2:
+        "अनुभवी आचार्यों के मार्गदर्शन में अपने व्यक्तित्व, रिश्तों, करियर और व्यक्तिगत विकास से जुड़े अंक ज्योतिष के संकेतों को समझें।",
+
+      numbersLabel: "नौ मूल अंक",
+      numbersTitle: "1 से 9 तक के",
+      numbersTitleHighlight: "अंकों का महत्व",
+      numbersDescription:
+        "प्रत्येक अंक का अपना विशेष पारंपरिक प्रतीकात्मक अर्थ और महत्व होता है।",
+
+      numbers: {
+        one: {
+          title: "नेतृत्व",
+          description: "स्वतंत्रता, आत्मविश्वास और नई शुरुआत का प्रतीक।"
+        },
+        two: {
+          title: "सामंजस्य",
+          description: "सहयोग, संवेदनशीलता और भावनात्मक संतुलन का प्रतीक।"
+        },
+        three: {
+          title: "रचनात्मकता",
+          description: "अभिव्यक्ति, आशावाद और कल्पनाशीलता से जुड़ा अंक।"
+        },
+        four: {
+          title: "स्थिरता",
+          description: "अनुशासन, व्यावहारिकता और मजबूत नींव का प्रतीक।"
+        },
+        five: {
+          title: "स्वतंत्रता",
+          description: "अनुकूलन क्षमता, जिज्ञासा और नए अनुभवों का प्रतीक।"
+        },
+        six: {
+          title: "जिम्मेदारी",
+          description: "देखभाल, परिवार और सामंजस्यपूर्ण रिश्तों से जुड़ा अंक।"
+        },
+        seven: {
+          title: "ज्ञान",
+          description: "आत्मचिंतन, सीखने और आध्यात्मिक खोज का प्रतीक।"
+        },
+        eight: {
+          title: "सफलता",
+          description: "महत्वाकांक्षा, व्यवस्था और भौतिक लक्ष्यों से जुड़ा अंक।"
+        },
+        nine: {
+          title: "करुणा",
+          description: "उदारता, समझ और मानव सेवा का प्रतीक।"
+        }
+      },
+
+      guidanceLabel: "जीवन के महत्वपूर्ण पहलू",
+      guidanceTitle: "जीवन के हर क्षेत्र में",
+      guidanceTitleHighlight: "अंक ज्योतिष मार्गदर्शन",
+      guidanceDescription:
+        "जीवन के महत्वपूर्ण क्षेत्रों में पारंपरिक अंक ज्योतिष के दृष्टिकोण को समझें।",
+
+      guidance: {
+        career: {
+          title: "करियर और व्यवसाय",
+          description: "अपने पेशेवर गुणों और करियर की दिशा से जुड़े अंक ज्योतिष के विचार जानें।"
+        },
+        relationships: {
+          title: "प्रेम और रिश्ते",
+          description: "रिश्तों और अनुकूलता के बारे में पारंपरिक अंक ज्योतिष के विचार समझें।"
+        },
+        finance: {
+          title: "धन और समृद्धि",
+          description: "आर्थिक लक्ष्यों और स्थिरता से जुड़े अंकों के प्रतीकात्मक अर्थ जानें।"
+        },
+        personal: {
+          title: "व्यक्तिगत विकास",
+          description: "आत्म-जागरूकता, आत्मविश्वास और व्यक्तिगत विकास से जुड़े संकेत समझें।"
+        }
+      },
+
+      processLabel: "परामर्श प्रक्रिया",
+      processTitle: "यह प्रक्रिया",
+      processTitleHighlight: "कैसे काम करती है",
+
+      process: {
+        stepOneTitle: "अपनी जानकारी दें",
+        stepOneText: "अंक ज्योतिष परामर्श के लिए अपना नाम और जन्मतिथि साझा करें।",
+        stepTwoTitle: "अंकों का विश्लेषण",
+        stepTwoText: "आचार्य पारंपरिक अंक ज्योतिष पद्धति से संबंधित अंकों का अध्ययन करेंगे।",
+        stepThreeTitle: "व्यक्तिगत मार्गदर्शन",
+        stepThreeText: "परामर्श के आधार पर अंकों का अर्थ और मार्गदर्शन प्राप्त करें।"
+      },
+
+      ctaLabel: "अपनी यात्रा शुरू करें",
+      ctaTitle: "जानें आपके",
+      ctaTitleHighlight: "अंक क्या बताते हैं",
+      ctaDescription:
+        "व्यक्तिगत अंक ज्योतिष मार्गदर्शन के लिए अनुभवी आचार्य से जुड़ें।",
+      ctaButton: "परामर्श बुक करें"
+    },
+
+
+    tarot: {
+      heroLabel: "टैरो मार्गदर्शन",
+      heroTitle: "जानें अपने जीवन के",
+      heroHighlight: " छिपे संदेश",
+      heroDescription:
+        "अनुभवी टैरो रीडर्स के साथ प्रेम, करियर, रिश्तों और जीवन के महत्वपूर्ण निर्णयों के बारे में मार्गदर्शन प्राप्त करें।",
+      bookButton: "टैरो रीडिंग बुक करें",
+      exploreButton: "रीडिंग देखें",
+      trustOne: "अनुभवी रीडर्स",
+      trustTwo: "निजी परामर्श",
+      trustThree: "हिंदी · अंग्रेज़ी · कन्नड़",
+
+      servicesLabel: "टैरो रीडिंग",
+      servicesTitle: "हर सवाल के लिए",
+      servicesHighlight: " सही मार्गदर्शन",
+      servicesDescription:
+        "अपनी जिज्ञासाओं और जरूरतों के अनुसार टैरो मार्गदर्शन का विकल्प चुनें।",
+      exploreReading: "रीडिंग देखें",
+
+      services: {
+        reading: {
+          title: "टैरो रीडिंग",
+          description:
+            "अपनी वर्तमान परिस्थितियों, रिश्तों और जीवन की यात्रा के बारे में महत्वपूर्ण जानकारी प्राप्त करें।"
+        },
+        love: {
+          title: "प्रेम और रिश्ते",
+          description:
+            "अपने प्रेम जीवन और रिश्तों से जुड़े सवालों को समझने के लिए मार्गदर्शन प्राप्त करें।"
+        },
+        career: {
+          title: "करियर और वित्त",
+          description:
+            "करियर के फैसलों, नए अवसरों और आर्थिक परिस्थितियों के बारे में मार्गदर्शन प्राप्त करें।"
+        },
+        future: {
+          title: "भविष्य का मार्गदर्शन",
+          description:
+            "जीवन के महत्वपूर्ण फैसलों के लिए संभावित रास्तों और आध्यात्मिक मार्गदर्शन को समझें।"
+        }
+      },
+
+      processLabel: "सरल प्रक्रिया",
+      processTitle: "आपकी टैरो रीडिंग",
+      processHighlight: " 3 चरणों में",
+
+      process: {
+        one: {
+          title: "रीडिंग चुनें",
+          description:
+            "अपनी जरूरत के अनुसार टैरो मार्गदर्शन का प्रकार चुनें।"
+        },
+        two: {
+          title: "रीडर से जुड़ें",
+          description:
+            "उपलब्ध टैरो रीडर और अपनी पसंद का परामर्श माध्यम चुनें।"
+        },
+        three: {
+          title: "मार्गदर्शन प्राप्त करें",
+          description:
+            "अपने सवालों पर चर्चा करें और व्यक्तिगत टैरो रीडिंग प्राप्त करें।"
+        }
+      },
+
+      symbolsLabel: "टैरो प्रतीक",
+      symbolsTitle: "हर कार्ड की अपनी",
+      symbolsHighlight: " एक कहानी",
+      symbolsDescription:
+        "टैरो कार्ड के प्रतीक और चित्र भावनाओं, संभावनाओं और जीवन के विभिन्न दृष्टिकोणों को समझने में मदद करते हैं।",
+
+      symbols: {
+        sun: {
+          title: "द सन",
+          description:
+            "सकारात्मक ऊर्जा, स्पष्टता और नए अवसरों का प्रतीक।"
+        },
+        moon: {
+          title: "द मून",
+          description:
+            "अंतर्ज्ञान, भावनाओं और गहरी समझ की आवश्यकता वाली परिस्थितियों का प्रतीक।"
+        },
+        star: {
+          title: "द स्टार",
+          description:
+            "आशा, प्रेरणा और नए आत्मविश्वास का प्रतीक।"
+        }
+      },
+
+      ctaLabel: "मार्गदर्शन के लिए तैयार हैं?",
+      ctaTitle: "अपना सवाल पूछें।",
+      ctaHighlight: " अपना रास्ता जानें।",
+      ctaDescription:
+        "अनुभवी टैरो रीडर से जुड़ें और अपना व्यक्तिगत परामर्श शुरू करें।",
+      ctaButton: "टैरो परामर्श बुक करें"
+    },
+
     //======================================================
     // FOOTER
     //======================================================
@@ -2482,6 +3388,51 @@ const translations = {
       close: "बंद करें",
       submit: "सबमिट करें",
     },
+
+
+    vastuConsultation: {
+      label: "वास्तु परामर्श",
+      headingStart: "पाएँ व्यक्तिगत",
+      headingHighlight: " वास्तु मार्गदर्शन",
+      description: "अपनी संपत्ति की जानकारी साझा करें। हमारे वास्तु विशेषज्ञ आपके स्थान की ऊर्जा और दिशाओं को समझने में आपकी सहायता करेंगे।",
+      propertyType: "संपत्ति का प्रकार",
+      selectPropertyType: "संपत्ति का प्रकार चुनें",
+      home: "घर",
+      office: "कार्यालय",
+      shop: "दुकान / व्यवसाय",
+      plot: "प्लॉट",
+      factory: "फैक्ट्री",
+      propertySize: "संपत्ति का आकार",
+      sizePlaceholder: "जैसे 30 × 50 फीट",
+      location: "संपत्ति का स्थान",
+      locationPlaceholder: "शहर / स्थान दर्ज करें",
+      facing: "संपत्ति की दिशा",
+      selectDirection: "दिशा चुनें",
+      north: "उत्तर",
+      south: "दक्षिण",
+      east: "पूर्व",
+      west: "पश्चिम",
+      northEast: "उत्तर-पूर्व",
+      northWest: "उत्तर-पश्चिम",
+      southEast: "दक्षिण-पूर्व",
+      southWest: "दक्षिण-पश्चिम",
+      name: "आपका नाम",
+      namePlaceholder: "अपना नाम दर्ज करें",
+      phone: "फोन नंबर",
+      phonePlaceholder: "अपना फोन नंबर दर्ज करें",
+      email: "ईमेल पता",
+      emailPlaceholder: "अपना ईमेल दर्ज करें",
+      concern: "अपनी वास्तु संबंधी समस्या बताएँ",
+      concernPlaceholder: "अपनी वास्तु समस्या, संपत्ति से जुड़ी परेशानी या जिस विषय पर आप मार्गदर्शन चाहते हैं, उसके बारे में बताएँ...",
+      privacy: "आपकी जानकारी पूरी तरह गोपनीय रखी जाएगी।",
+      submitting: "सबमिट हो रहा है...",
+      submitButton: "परामर्श के लिए अनुरोध करें →",
+      submitError: "परामर्श अनुरोध सबमिट नहीं हो सका। कृपया दोबारा प्रयास करें।",
+      successTitle: "आपका परामर्श अनुरोध प्राप्त हो गया है",
+      successDescription: "अपनी जानकारी साझा करने के लिए धन्यवाद। हमारे वास्तु विशेषज्ञ जल्द ही आपसे संपर्क करेंगे।",
+      submitAnother: "एक और अनुरोध भेजें"
+    },
+
 
   },
 
@@ -3623,6 +4574,490 @@ const translations = {
       savedOnText: "ಉಳಿಸಿದ ದಿನಾಂಕ:",
 
     },
+
+
+    // =====================================================
+    // JYOTISH
+    // =====================================================
+    jyotish: {
+      label: "ವೈದಿಕ ಜ್ಯೋತಿಷ್ಯ",
+
+      heroTitle: "ನಿಮ್ಮ ಜೀವನವನ್ನು",
+      heroHighlight: "ಜ್ಯೋತಿಷ್ಯದ ಮೂಲಕ ಅರ್ಥಮಾಡಿಕೊಳ್ಳಿ",
+      heroDescription:
+        "ವೈದಿಕ ಜ್ಯೋತಿಷ್ಯದ ಪ್ರಾಚೀನ ಜ್ಞಾನ ಮತ್ತು ಅನುಭವಿ ಆಚಾರ್ಯರ ಮಾರ್ಗದರ್ಶನದೊಂದಿಗೆ ನಿಮ್ಮ ಜೀವನ, ವೃತ್ತಿ, ಸಂಬಂಧಗಳು ಮತ್ತು ಭವಿಷ್ಯದ ಪ್ರಶ್ನೆಗಳಿಗೆ ವೈಯಕ್ತಿಕ ಸಲಹೆ ಪಡೆಯಿರಿ.",
+      bookButton: "ಸಮಾಲೋಚನೆ ಬುಕ್ ಮಾಡಿ",
+      exploreButton: "ಸೇವೆಗಳನ್ನು ನೋಡಿ",
+
+      consultations: "ಸಮಾಲೋಚನೆಗಳು",
+      acharyas: "ಆಚಾರ್ಯರು",
+      rating: "ಗ್ರಾಹಕರ ರೇಟಿಂಗ್",
+
+      chartTitle: "ನಕ್ಷತ್ರಗಳಲ್ಲಿ ಬರೆದಿರುವ ಮಾರ್ಗದರ್ಶನ",
+      chartSubtitle: "ಪ್ರಾಚೀನ ಜ್ಞಾನ, ಆಧುನಿಕ ಸಂಪರ್ಕ.",
+
+      introLabel: "ವೈದಿಕ ಜ್ಞಾನ",
+      introTitle: "ಜ್ಯೋತಿಷ್ಯದ ಪ್ರಾಚೀನ ಜ್ಞಾನವನ್ನು",
+      introHighlight: "ನಿಮ್ಮ ಜೀವನದೊಂದಿಗೆ ಜೋಡಿಸಿಕೊಳ್ಳಿ",
+      introDescription:
+        "ವೈದಿಕ ಜ್ಯೋತಿಷ್ಯವು ಗ್ರಹಗಳು, ನಕ್ಷತ್ರಗಳು ಮತ್ತು ಜನ್ಮ ಕುಂಡಲಿಯ ಅಧ್ಯಯನವನ್ನು ಆಧರಿಸಿದ ಸಾಂಪ್ರದಾಯಿಕ ಪದ್ಧತಿಯಾಗಿದೆ. ನಿಮ್ಮ ಜೀವನದ ವಿವಿಧ ಅಂಶಗಳನ್ನು ಉತ್ತಮವಾಗಿ ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು AstroConnect ನಿಮ್ಮನ್ನು ಅನುಭವಿ ಆಚಾರ್ಯರೊಂದಿಗೆ ಸಂಪರ್ಕಿಸುತ್ತದೆ.",
+
+      servicesLabel: "ನಮ್ಮ ಜ್ಯೋತಿಷ್ಯ ಸೇವೆಗಳು",
+      servicesTitle: "ನಿಮ್ಮ ಜೀವನದ ಪ್ರತಿಯೊಂದು ಹಂತಕ್ಕೂ",
+      servicesHighlight: "ವೈಯಕ್ತಿಕ ಮಾರ್ಗದರ್ಶನ",
+      servicesDescription:
+        "ನಿಮ್ಮ ಅಗತ್ಯಗಳಿಗೆ ಅನುಗುಣವಾಗಿ ಜ್ಯೋತಿಷ್ಯ ಸೇವೆಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ ಮತ್ತು ಅನುಭವಿ ಆಚಾರ್ಯರಿಂದ ಸಮಾಲೋಚನೆ ಪಡೆಯಿರಿ.",
+
+      birthChart: {
+        title: "ಜನ್ಮ ಕುಂಡಲಿ ವಿಶ್ಲೇಷಣೆ",
+        description:
+          "ನಿಮ್ಮ ಜನ್ಮ ಕುಂಡಲಿ, ಗ್ರಹಗಳ ಸ್ಥಾನಗಳು ಮತ್ತು ಜ್ಯೋತಿಷ್ಯದ ಯೋಗಗಳನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಿ."
+      },
+
+      lifeGuidance: {
+        title: "ಜೀವನ ಮಾರ್ಗದರ್ಶನ",
+        description:
+          "ಜೀವನದ ಪ್ರಮುಖ ನಿರ್ಧಾರಗಳು ಮತ್ತು ವೈಯಕ್ತಿಕ ಪ್ರಶ್ನೆಗಳಿಗೆ ಜ್ಯೋತಿಷ್ಯ ಮಾರ್ಗದರ್ಶನ ಪಡೆಯಿರಿ."
+      },
+
+      planetary: {
+        title: "ಗ್ರಹಗಳ ಮಾರ್ಗದರ್ಶನ",
+        description:
+          "ಗ್ರಹಗಳ ಸ್ಥಾನಗಳು ಮತ್ತು ಅವುಗಳ ಸಾಂಪ್ರದಾಯಿಕ ಜ್ಯೋತಿಷ್ಯ ಮಹತ್ವವನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಿ."
+      },
+
+      career: {
+        title: "ವೃತ್ತಿ ಜ್ಯೋತಿಷ್ಯ",
+        description:
+          "ವೃತ್ತಿ, ಉದ್ಯೋಗ, ವ್ಯಾಪಾರ ಮತ್ತು ವೃತ್ತಿಪರ ಜೀವನಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ಪ್ರಶ್ನೆಗಳಿಗೆ ಸಲಹೆ ಪಡೆಯಿರಿ."
+      },
+
+      relationship: {
+        title: "ಸಂಬಂಧಗಳ ಮಾರ್ಗದರ್ಶನ",
+        description:
+          "ಪ್ರೀತಿ, ವಿವಾಹ ಮತ್ತು ಸಂಬಂಧಗಳಿಗೆ ಸಂಬಂಧಿಸಿದ ಪ್ರಶ್ನೆಗಳಿಗೆ ವೈಯಕ್ತಿಕ ಜ್ಯೋತಿಷ್ಯ ಮಾರ್ಗದರ್ಶನ ಪಡೆಯಿರಿ."
+      },
+
+      personal: {
+        title: "ವೈಯಕ್ತಿಕ ಸಮಾಲೋಚನೆ",
+        description:
+          "ನಿಮ್ಮ ನಿರ್ದಿಷ್ಟ ಪ್ರಶ್ನೆಗಳು ಮತ್ತು ವೈಯಕ್ತಿಕ ಪರಿಸ್ಥಿತಿಗಳಿಗೆ ಅನುಗುಣವಾಗಿ ಅನುಭವಿ ಆಚಾರ್ಯರಿಂದ ಸಲಹೆ ಪಡೆಯಿರಿ."
+      },
+
+      consultAcharya: "ಆಚಾರ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ",
+
+      processLabel: "ಸರಳ ಪ್ರಕ್ರಿಯೆ",
+      processTitle: "ಸಮಾಲೋಚನೆಯ",
+      processHighlight: "ನಾಲ್ಕು ಸುಲಭ ಹಂತಗಳು",
+
+      step1: {
+        title: "ಸೇವೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+        description: "ನಿಮ್ಮ ಅಗತ್ಯಕ್ಕೆ ಅನುಗುಣವಾಗಿ ಜ್ಯೋತಿಷ್ಯ ಸೇವೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ."
+      },
+
+      step2: {
+        title: "ಆಚಾರ್ಯರನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+        description: "ಅನುಭವ ಮತ್ತು ಪರಿಣತಿಯ ಆಧಾರದ ಮೇಲೆ ಆಚಾರ್ಯರನ್ನು ಆಯ್ಕೆಮಾಡಿ."
+      },
+
+      step3: {
+        title: "ನಿಮ್ಮ ಸೆಷನ್ ಬುಕ್ ಮಾಡಿ",
+        description: "ನಿಮಗೆ ಅನುಕೂಲವಾದ ದಿನಾಂಕ ಮತ್ತು ಸಮಯವನ್ನು ಆಯ್ಕೆಮಾಡಿ."
+      },
+
+      step4: {
+        title: "ಮಾರ್ಗದರ್ಶನ ಪಡೆಯಿರಿ",
+        description: "ಆಚಾರ್ಯರೊಂದಿಗೆ ಸಂಪರ್ಕಿಸಿ ಮತ್ತು ನಿಮ್ಮ ಪ್ರಶ್ನೆಗಳನ್ನು ಚರ್ಚಿಸಿ."
+      },
+
+      benefitsLabel: "AstroConnect ಅನ್ನು ಏಕೆ ಆಯ್ಕೆಮಾಡಬೇಕು",
+      benefitsTitle: "ವಿಶ್ವಾಸಾರ್ಹ ಮಾರ್ಗದರ್ಶನದೊಂದಿಗೆ",
+      benefitsHighlight: "ಮುಂದೆ ಸಾಗಿರಿ",
+      benefitsDescription:
+        "ಸಾಂಪ್ರದಾಯಿಕ ಜ್ಯೋತಿಷ್ಯ ಜ್ಞಾನವನ್ನು ಸುಲಭ ಮತ್ತು ವಿಶ್ವಾಸಾರ್ಹ ಡಿಜಿಟಲ್ ಅನುಭವದ ಮೂಲಕ ನಿಮಗೆ ತಲುಪಿಸುವುದು ನಮ್ಮ ಉದ್ದೇಶವಾಗಿದೆ.",
+
+      benefit1: {
+        title: "ಅನುಭವಿ ಆಚಾರ್ಯರು",
+        description: "ವಿವಿಧ ಜ್ಯೋತಿಷ್ಯ ಕ್ಷೇತ್ರಗಳ ಅನುಭವಿ ತಜ್ಞರೊಂದಿಗೆ ಸಂಪರ್ಕಿಸಿ."
+      },
+
+      benefit2: {
+        title: "ವೈಯಕ್ತಿಕ ಸಮಾಲೋಚನೆ",
+        description: "ನಿಮ್ಮ ಅಗತ್ಯಗಳು ಮತ್ತು ಪ್ರಶ್ನೆಗಳಿಗೆ ಅನುಗುಣವಾಗಿ ಮಾರ್ಗದರ್ಶನ ಪಡೆಯಿರಿ."
+      },
+
+      benefit3: {
+        title: "ಅಧಿಕೃತ ವೈದಿಕ ಜ್ಞಾನ",
+        description: "ಸಾಂಪ್ರದಾಯಿಕ ವೈದಿಕ ಜ್ಯೋತಿಷ್ಯ ತತ್ವಗಳನ್ನು ಆಧರಿಸಿದ ಮಾರ್ಗದರ್ಶನ."
+      },
+
+      benefit4: {
+        title: "ಸುಲಭ ಬುಕ್ಕಿಂಗ್",
+        description: "ನಿಮ್ಮ ಅನುಕೂಲಕ್ಕೆ ತಕ್ಕಂತೆ ಆಚಾರ್ಯ ಮತ್ತು ಸಮಾಲೋಚನೆಯ ಸಮಯವನ್ನು ಆಯ್ಕೆಮಾಡಿ."
+      },
+
+      benefit5: {
+        title: "ಬಹುಭಾಷಾ ಅನುಭವ",
+        description: "ನಿಮ್ಮ ಆದ್ಯತೆಯ ಭಾಷೆಯಲ್ಲಿ AstroConnect ಬಳಸಿ."
+      },
+
+      benefit6: {
+        title: "ಸುಲಭ ಡಿಜಿಟಲ್ ವೇದಿಕೆ",
+        description: "ಜ್ಯೋತಿಷ್ಯ ಸೇವೆಗಳು ಮತ್ತು ಆಚಾರ್ಯರ ಮಾಹಿತಿಯನ್ನು ಒಂದೇ ಸ್ಥಳದಲ್ಲಿ ಪಡೆಯಿರಿ."
+      },
+
+      meetAcharyas: "ನಮ್ಮ ಆಚಾರ್ಯರನ್ನು ಭೇಟಿ ಮಾಡಿ",
+
+      ctaLabel: "ನಿಮ್ಮ ಜ್ಯೋತಿಷ್ಯ ಪ್ರಯಾಣವನ್ನು ಪ್ರಾರಂಭಿಸಿ",
+      ctaTitle: "ನಿಮ್ಮ ಜೀವನವನ್ನು",
+      ctaHighlight: "ಇನ್ನಷ್ಟು ಚೆನ್ನಾಗಿ ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಬಯಸುವಿರಾ?",
+      ctaDescription:
+        "ಅನುಭವಿ ಆಚಾರ್ಯರೊಂದಿಗೆ ಸಂಪರ್ಕಿಸಿ ಮತ್ತು ನಿಮ್ಮ ಪ್ರಮುಖ ಪ್ರಶ್ನೆಗಳಿಗೆ ವೈಯಕ್ತಿಕ ಜ್ಯೋತಿಷ್ಯ ಮಾರ್ಗದರ್ಶನ ಪಡೆಯಿರಿ.",
+      ctaButton: "ಸಮಾಲೋಚನೆ ಬುಕ್ ಮಾಡಿ"
+    },
+
+    // =====================================================
+    // VASTU
+    // =====================================================
+
+
+    vastu: {
+      heroLabel: "ವಾಸ್ತು ಸಮಾಲೋಚನೆ",
+      heroTitle: "ಸೃಷ್ಟಿಸಿ ಒಂದು",
+      heroHighlight: "ಸಮತೋಲಿತ ಸ್ಥಳ",
+      heroDescription: "ನಿಮ್ಮ ಮನೆ, ಕೆಲಸದ ಸ್ಥಳ ಮತ್ತು ಆಸ್ತಿಗಾಗಿ ಅನುಭವಿ AstroConnect ಆಚಾರ್ಯರಿಂದ ಸಾಂಪ್ರದಾಯಿಕ ವಾಸ್ತು ಮಾರ್ಗದರ್ಶನ ಪಡೆಯಿರಿ.",
+      exploreServices: "ವಾಸ್ತು ಸೇವೆಗಳನ್ನು ನೋಡಿ",
+      howItWorks: "ಇದು ಹೇಗೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ",
+      traditionalWisdom: "ಸಾಂಪ್ರದಾಯಿಕ ಜ್ಞಾನ",
+      personalGuidance: "ವೈಯಕ್ತಿಕ ಮಾರ್ಗದರ್ಶನ",
+
+      cardLabel: "ಸಾಂಪ್ರದಾಯಿಕ ವಾಸ್ತು ಮಾರ್ಗದರ್ಶನ",
+      cardTitle: "ಮನೆ • ಕಚೇರಿ • ನಿವೇಶನ",
+      cardDescription: "ನಿಮ್ಮ ಅಗತ್ಯಗಳಿಗೆ ಅನುಗುಣವಾಗಿ ವೈಯಕ್ತಿಕ ಸಮಾಲೋಚನೆ.",
+
+      introLabel: "ವಾಸ್ತು ಏಕೆ",
+      introTitle: "ನೀವು ವಾಸಿಸುವ",
+      introHighlight: "ಸ್ಥಳಗಳಿಗೆ ಮಾರ್ಗದರ್ಶನ",
+      introDescription: "ವಾಸ್ತು ಸಮಾಲೋಚನೆಯು ದಿಕ್ಕುಗಳು, ಸ್ಥಳಗಳ ಸ್ಥಾನ ಮತ್ತು ಅವುಗಳ ವಿನ್ಯಾಸಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ಸಾಂಪ್ರದಾಯಿಕ ತತ್ವಗಳ ಮೇಲೆ ಕೇಂದ್ರೀಕರಿಸುತ್ತದೆ. ನಿಮ್ಮ ಅಗತ್ಯಕ್ಕೆ ತಕ್ಕ ಮಾರ್ಗದರ್ಶನವನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
+
+      servicesLabel: "ನಮ್ಮ ಸೇವೆಗಳು",
+      servicesTitle: "ಆಯ್ಕೆಮಾಡಿ ನಿಮ್ಮ",
+      servicesHighlight: "ವಾಸ್ತು ಸಮಾಲೋಚನೆ",
+      servicesDescription: "ನಿಮಗೆ ಬೇಕಾದ ವಾಸ್ತು ಮಾರ್ಗದರ್ಶನದ ಪ್ರಕಾರವನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
+      consultNow: "ಈಗ ಸಮಾಲೋಚಿಸಿ",
+
+      services: {
+        home: {
+          title: "ಮನೆಯ ವಾಸ್ತು",
+          description: "ನಿಮ್ಮ ಮನೆಯ ಪ್ರಮುಖ ಸ್ಥಳಗಳ ಸ್ಥಾನ ಮತ್ತು ವ್ಯವಸ್ಥೆಯ ಕುರಿತು ಮಾರ್ಗದರ್ಶನ ಪಡೆಯಿರಿ."
+        },
+        office: {
+          title: "ಕಚೇರಿಯ ವಾಸ್ತು",
+          description: "ಕೆಲಸದ ಸ್ಥಳ, ಕ್ಯಾಬಿನ್, ಪ್ರವೇಶ ದ್ವಾರ ಮತ್ತು ಪ್ರಮುಖ ಪ್ರದೇಶಗಳಿಗೆ ಸಂಬಂಧಿಸಿದ ಸಾಂಪ್ರದಾಯಿಕ ವಾಸ್ತು ತತ್ವಗಳನ್ನು ತಿಳಿಯಿರಿ."
+        },
+        plot: {
+          title: "ನಿವೇಶನದ ವಾಸ್ತು",
+          description: "ನಿಮ್ಮ ಆಸ್ತಿಯ ಯೋಜನೆ ಅಥವಾ ನಿರ್ಮಾಣ ಪ್ರಾರಂಭಿಸುವ ಮೊದಲು ಸಾಂಪ್ರದಾಯಿಕ ವಾಸ್ತು ಮಾರ್ಗದರ್ಶನ ಪಡೆಯಿರಿ."
+        },
+        direction: {
+          title: "ದಿಕ್ಕುಗಳ ವಿಶ್ಲೇಷಣೆ",
+          description: "ದಿಕ್ಕುಗಳ ಸಾಂಪ್ರದಾಯಿಕ ಮಹತ್ವ ಮತ್ತು ಸ್ಥಳ ಯೋಜನೆಯಲ್ಲಿ ಅವುಗಳ ಬಳಕೆಯನ್ನು ತಿಳಿಯಿರಿ."
+        }
+      },
+
+      guidanceLabel: "ವೈಯಕ್ತಿಕ ಮಾರ್ಗದರ್ಶನ",
+      guidanceTitle: "ನಿಮ್ಮ ಸ್ಥಳವನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಿ",
+      guidanceHighlight: "ತಜ್ಞರ ಮಾರ್ಗದರ್ಶನದೊಂದಿಗೆ",
+      guidanceDescription: "ಪ್ರತಿಯೊಂದು ಆಸ್ತಿಗೂ ವಿಭಿನ್ನ ಅಗತ್ಯಗಳಿರುತ್ತವೆ. ನಿಮ್ಮ ಸ್ಥಳ ಮತ್ತು ಪ್ರಶ್ನೆಗಳ ಕುರಿತು ಚರ್ಚಿಸಲು AstroConnect ನಿಮಗೆ ಆಚಾರ್ಯರೊಂದಿಗೆ ಸಂಪರ್ಕ ಕಲ್ಪಿಸುತ್ತದೆ.",
+
+      points: {
+        point1: "ನಿಮ್ಮ ಮನೆ ಅಥವಾ ಕೆಲಸದ ಸ್ಥಳದ ಅಗತ್ಯಗಳ ಕುರಿತು ಚರ್ಚಿಸಿ.",
+        point2: "ದಿಕ್ಕುಗಳು ಮತ್ತು ಸ್ಥಳಗಳ ವ್ಯವಸ್ಥೆಗೆ ಸಂಬಂಧಿಸಿದ ಪ್ರಶ್ನೆಗಳನ್ನು ಕೇಳಿ.",
+        point3: "ನಿಮ್ಮ ಸಮಾಲೋಚನೆಯ ಆಧಾರದ ಮೇಲೆ ಮಾರ್ಗದರ್ಶನ ಪಡೆಯಿರಿ."
+      },
+
+      wisdomLabel: "ಶಾಶ್ವತ ಜ್ಞಾನ",
+      wisdomTitle: "ಸಾಂಪ್ರದಾಯಿಕ ಜ್ಞಾನ",
+      wisdomDescription: "ಅನುಭವಿ ವಾಸ್ತು ತಜ್ಞರ ಮಾರ್ಗದರ್ಶನದೊಂದಿಗೆ ವಾಸ್ತು ತತ್ವಗಳನ್ನು ತಿಳಿಯಿರಿ.",
+      wisdomFooter: "AstroConnect ವಾಸ್ತು ಸಮಾಲೋಚನೆ",
+
+      processLabel: "ಇದು ಹೇಗೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ",
+      processTitle: "ಸರಳ ಸಮಾಲೋಚನೆ",
+      processHighlight: "ಪ್ರಕ್ರಿಯೆ",
+      processDescription: "AstroConnect ಮೂಲಕ ವಾಸ್ತು ಮಾರ್ಗದರ್ಶನ ಪಡೆಯುವುದು ಸರಳ ಮತ್ತು ಸುಲಭವಾಗಿದೆ.",
+
+      process: {
+        step1: {
+          title: "ನಿಮ್ಮ ವಿವರಗಳನ್ನು ಹಂಚಿಕೊಳ್ಳಿ",
+          description: "ನಿಮ್ಮ ಆಸ್ತಿಯ ವಿವರಗಳು ಮತ್ತು ಸಮಾಲೋಚನೆಗೆ ಅಗತ್ಯವಾದ ಮಾಹಿತಿಯನ್ನು ನೀಡಿ."
+        },
+        step2: {
+          title: "ಆಚಾರ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ",
+          description: "ಅನುಭವಿ AstroConnect ಆಚಾರ್ಯರೊಂದಿಗೆ ನಿಮ್ಮ ಅಗತ್ಯಗಳ ಕುರಿತು ಚರ್ಚಿಸಿ."
+        },
+        step3: {
+          title: "ಮಾರ್ಗದರ್ಶನ ಪಡೆಯಿರಿ",
+          description: "ನಿಮ್ಮ ಸಮಾಲೋಚನೆಯ ಆಧಾರದ ಮೇಲೆ ವೈಯಕ್ತಿಕ ಸಾಂಪ್ರದಾಯಿಕ ವಾಸ್ತು ಮಾರ್ಗದರ್ಶನ ಪಡೆಯಿರಿ."
+        }
+      },
+
+      ctaLabel: "ನಿಮ್ಮ ಸಮಾಲೋಚನೆಯನ್ನು ಪ್ರಾರಂಭಿಸಿ",
+      ctaTitle: "ವಾಸ್ತು ಮಾರ್ಗದರ್ಶನ ಬೇಕೇ?",
+      ctaDescription: "AstroConnect ಆಚಾರ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ ಮತ್ತು ನಿಮ್ಮ ಮನೆ, ಕಚೇರಿ ಅಥವಾ ಆಸ್ತಿಯ ಅಗತ್ಯಗಳ ಕುರಿತು ಚರ್ಚಿಸಿ.",
+      ctaButton: "ಆಚಾರ್ಯರನ್ನು ಹುಡುಕಿ"
+    },
+
+
+    vastuConsultation: {
+      label: "ವಾಸ್ತು ಸಮಾಲೋಚನೆ",
+      headingStart: "ವೈಯಕ್ತಿಕ",
+      headingHighlight: " ವಾಸ್ತು ಮಾರ್ಗದರ್ಶನ ಪಡೆಯಿರಿ",
+      description: "ನಿಮ್ಮ ಆಸ್ತಿಯ ವಿವರಗಳನ್ನು ಹಂಚಿಕೊಳ್ಳಿ. ನಮ್ಮ ವಾಸ್ತು ತಜ್ಞರು ನಿಮ್ಮ ಸ್ಥಳದ ಶಕ್ತಿ ಮತ್ತು ದಿಕ್ಕುಗಳನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಸಹಾಯ ಮಾಡುತ್ತಾರೆ.",
+      propertyType: "ಆಸ್ತಿಯ ಪ್ರಕಾರ",
+      selectPropertyType: "ಆಸ್ತಿಯ ಪ್ರಕಾರವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+      home: "ಮನೆ",
+      office: "ಕಚೇರಿ",
+      shop: "ಅಂಗಡಿ / ವ್ಯಾಪಾರ",
+      plot: "ಜಾಗ",
+      factory: "ಕಾರ್ಖಾನೆ",
+      propertySize: "ಆಸ್ತಿಯ ಗಾತ್ರ",
+      sizePlaceholder: "ಉದಾ. 30 × 50 ಅಡಿ",
+      location: "ಆಸ್ತಿಯ ಸ್ಥಳ",
+      locationPlaceholder: "ನಗರ / ಸ್ಥಳವನ್ನು ನಮೂದಿಸಿ",
+      facing: "ಆಸ್ತಿಯ ದಿಕ್ಕು",
+      selectDirection: "ದಿಕ್ಕನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+      north: "ಉತ್ತರ",
+      south: "ದಕ್ಷಿಣ",
+      east: "ಪೂರ್ವ",
+      west: "ಪಶ್ಚಿಮ",
+      northEast: "ಈಶಾನ್ಯ",
+      northWest: "ವಾಯುವ್ಯ",
+      southEast: "ಆಗ್ನೇಯ",
+      southWest: "ನೈಋತ್ಯ",
+      name: "ನಿಮ್ಮ ಹೆಸರು",
+      namePlaceholder: "ನಿಮ್ಮ ಹೆಸರನ್ನು ನಮೂದಿಸಿ",
+      phone: "ಫೋನ್ ಸಂಖ್ಯೆ",
+      phonePlaceholder: "ನಿಮ್ಮ ಫೋನ್ ಸಂಖ್ಯೆಯನ್ನು ನಮೂದಿಸಿ",
+      email: "ಇಮೇಲ್ ವಿಳಾಸ",
+      emailPlaceholder: "ನಿಮ್ಮ ಇಮೇಲ್ ನಮೂದಿಸಿ",
+      concern: "ನಿಮ್ಮ ವಾಸ್ತು ಸಮಸ್ಯೆಯ ಬಗ್ಗೆ ತಿಳಿಸಿ",
+      concernPlaceholder: "ನಿಮ್ಮ ವಾಸ್ತು ಸಮಸ್ಯೆ, ಆಸ್ತಿಗೆ ಸಂಬಂಧಿಸಿದ ತೊಂದರೆ ಅಥವಾ ನಿಮಗೆ ಬೇಕಾದ ಮಾರ್ಗದರ್ಶನದ ಬಗ್ಗೆ ವಿವರಿಸಿ...",
+      privacy: "ನಿಮ್ಮ ಮಾಹಿತಿಯನ್ನು ಗೌಪ್ಯವಾಗಿ ಇರಿಸಲಾಗುತ್ತದೆ.",
+      submitting: "ಸಲ್ಲಿಸಲಾಗುತ್ತಿದೆ...",
+      submitButton: "ಸಮಾಲೋಚನೆಗಾಗಿ ವಿನಂತಿಸಿ →",
+      submitError: "ಸಮಾಲೋಚನೆ ವಿನಂತಿಯನ್ನು ಸಲ್ಲಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+      successTitle: "ನಿಮ್ಮ ಸಮಾಲೋಚನೆ ವಿನಂತಿ ಸ್ವೀಕರಿಸಲಾಗಿದೆ",
+      successDescription: "ನಿಮ್ಮ ವಿವರಗಳನ್ನು ಹಂಚಿಕೊಂಡಿದ್ದಕ್ಕಾಗಿ ಧನ್ಯವಾದಗಳು. ನಮ್ಮ ವಾಸ್ತು ತಜ್ಞರು ಶೀಘ್ರದಲ್ಲೇ ನಿಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸುತ್ತಾರೆ.",
+      submitAnother: "ಮತ್ತೊಂದು ವಿನಂತಿಯನ್ನು ಸಲ್ಲಿಸಿ"
+    },
+
+    numerology: {
+      label: "ಸಂಖ್ಯೆಗಳ ಶಕ್ತಿ",
+      heroTitle: "ತಿಳಿಯಿರಿ",
+      heroTitleHighlight: "ಸಂಖ್ಯೆಗಳ ಮಹತ್ವ",
+      heroDescription:
+        "ನಿಮ್ಮ ಜನ್ಮ ದಿನಾಂಕಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ಸಂಖ್ಯೆಗಳು ನಿಮ್ಮ ವ್ಯಕ್ತಿತ್ವ, ಸಾಮರ್ಥ್ಯಗಳು ಮತ್ತು ಜೀವನದ ಪಯಣದ ಬಗ್ಗೆ ಏನು ಸೂಚಿಸುತ್ತವೆ ಎಂಬುದನ್ನು ತಿಳಿಯಿರಿ.",
+      consultButton: "ತಜ್ಞರ ಸಲಹೆ ಪಡೆಯಿರಿ",
+      exploreButton: "ಸಂಖ್ಯೆಗಳನ್ನು ಅನ್ವೇಷಿಸಿ",
+      trustedTitle: "ಸಾಂಪ್ರದಾಯಿಕ ಸಂಖ್ಯಾಶಾಸ್ತ್ರ ಮಾರ್ಗದರ್ಶನ",
+      trustedText: "ನಿಮ್ಮ ಸಂಖ್ಯೆಗಳ ಅರ್ಥವನ್ನು ತಿಳಿಯಿರಿ",
+      coreNumber: "ಜೀವನ ಪಥ ಸಂಖ್ಯೆ",
+
+      introLabel: "ಸಂಖ್ಯಾಶಾಸ್ತ್ರವನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಿ",
+      introTitle: "ಸಂಖ್ಯೆಗಳು ಹೇಳುತ್ತವೆ",
+      introTitleHighlight: "ನಿಮ್ಮ ಜೀವನದ ಕಥೆಯನ್ನು",
+      introText1:
+        "ಸಂಖ್ಯಾಶಾಸ್ತ್ರವು ಸಂಖ್ಯೆಗಳ ಸಾಂಕೇತಿಕ ಅರ್ಥ ಮತ್ತು ಮಾನವ ಜೀವನದೊಂದಿಗಿನ ಅವುಗಳ ಸಂಬಂಧವನ್ನು ಅಧ್ಯಯನ ಮಾಡುವ ಸಾಂಪ್ರದಾಯಿಕ ಪದ್ಧತಿಯಾಗಿದೆ.",
+      introText2:
+        "ಅನುಭವಿ ಆಚಾರ್ಯರ ಮಾರ್ಗದರ್ಶನದಲ್ಲಿ ನಿಮ್ಮ ವ್ಯಕ್ತಿತ್ವ, ಸಂಬಂಧಗಳು, ವೃತ್ತಿ ಮತ್ತು ವೈಯಕ್ತಿಕ ಬೆಳವಣಿಗೆಗೆ ಸಂಬಂಧಿಸಿದ ಸಂಖ್ಯಾಶಾಸ್ತ್ರದ ಒಳನೋಟಗಳನ್ನು ತಿಳಿಯಿರಿ.",
+
+      numbersLabel: "ಒಂಬತ್ತು ಮೂಲ ಸಂಖ್ಯೆಗಳು",
+      numbersTitle: "1 ರಿಂದ 9 ರವರೆಗಿನ",
+      numbersTitleHighlight: "ಸಂಖ್ಯೆಗಳ ಮಹತ್ವ",
+      numbersDescription:
+        "ಪ್ರತಿಯೊಂದು ಸಂಖ್ಯೆಯೂ ತನ್ನದೇ ಆದ ಸಾಂಪ್ರದಾಯಿಕ ಸಾಂಕೇತಿಕ ಅರ್ಥ ಮತ್ತು ಮಹತ್ವವನ್ನು ಹೊಂದಿದೆ.",
+
+      numbers: {
+        one: {
+          title: "ನಾಯಕತ್ವ",
+          description: "ಸ್ವಾತಂತ್ರ್ಯ, ಆತ್ಮವಿಶ್ವಾಸ ಮತ್ತು ಹೊಸ ಆರಂಭಗಳ ಸಂಕೇತ."
+        },
+        two: {
+          title: "ಸಾಮರಸ್ಯ",
+          description: "ಸಹಕಾರ, ಸೂಕ್ಷ್ಮತೆ ಮತ್ತು ಭಾವನಾತ್ಮಕ ಸಮತೋಲನದ ಸಂಕೇತ."
+        },
+        three: {
+          title: "ಸೃಜನಶೀಲತೆ",
+          description: "ಅಭಿವ್ಯಕ್ತಿ, ಆಶಾವಾದ ಮತ್ತು ಕಲ್ಪನಾಶಕ್ತಿಗೆ ಸಂಬಂಧಿಸಿದ ಸಂಖ್ಯೆ."
+        },
+        four: {
+          title: "ಸ್ಥಿರತೆ",
+          description: "ಶಿಸ್ತು, ಪ್ರಾಯೋಗಿಕತೆ ಮತ್ತು ಬಲವಾದ ಅಡಿಪಾಯದ ಸಂಕೇತ."
+        },
+        five: {
+          title: "ಸ್ವಾತಂತ್ರ್ಯ",
+          description: "ಹೊಂದಿಕೊಳ್ಳುವಿಕೆ, ಕುತೂಹಲ ಮತ್ತು ಹೊಸ ಅನುಭವಗಳ ಸಂಕೇತ."
+        },
+        six: {
+          title: "ಜವಾಬ್ದಾರಿ",
+          description: "ಕಾಳಜಿ, ಕುಟುಂಬ ಮತ್ತು ಸಾಮರಸ್ಯದ ಸಂಬಂಧಗಳಿಗೆ ಸಂಬಂಧಿಸಿದ ಸಂಖ್ಯೆ."
+        },
+        seven: {
+          title: "ಜ್ಞಾನ",
+          description: "ಆತ್ಮಾವಲೋಕನ, ಕಲಿಕೆ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಅನ್ವೇಷಣೆಯ ಸಂಕೇತ."
+        },
+        eight: {
+          title: "ಸಾಧನೆ",
+          description: "ಮಹತ್ವಾಕಾಂಕ್ಷೆ, ವ್ಯವಸ್ಥೆ ಮತ್ತು ಭೌತಿಕ ಗುರಿಗಳಿಗೆ ಸಂಬಂಧಿಸಿದ ಸಂಖ್ಯೆ."
+        },
+        nine: {
+          title: "ಕರುಣೆ",
+          description: "ಉದಾರತೆ, ತಿಳುವಳಿಕೆ ಮತ್ತು ಮಾನವೀಯ ಮೌಲ್ಯಗಳ ಸಂಕೇತ."
+        }
+      },
+
+      guidanceLabel: "ಜೀವನದ ಪ್ರಮುಖ ಅಂಶಗಳು",
+      guidanceTitle: "ಜೀವನದ ಪ್ರತಿಯೊಂದು ಕ್ಷೇತ್ರಕ್ಕೂ",
+      guidanceTitleHighlight: "ಸಂಖ್ಯಾಶಾಸ್ತ್ರ ಮಾರ್ಗದರ್ಶನ",
+      guidanceDescription:
+        "ಜೀವನದ ಪ್ರಮುಖ ಕ್ಷೇತ್ರಗಳಲ್ಲಿ ಸಾಂಪ್ರದಾಯಿಕ ಸಂಖ್ಯಾಶಾಸ್ತ್ರದ ದೃಷ್ಟಿಕೋನವನ್ನು ತಿಳಿಯಿರಿ.",
+
+      guidance: {
+        career: {
+          title: "ವೃತ್ತಿ ಮತ್ತು ಉದ್ಯೋಗ",
+          description: "ವೃತ್ತಿಪರ ಸಾಮರ್ಥ್ಯಗಳು ಮತ್ತು ವೃತ್ತಿಯ ದಿಕ್ಕಿಗೆ ಸಂಬಂಧಿಸಿದ ಸಂಖ್ಯಾಶಾಸ್ತ್ರದ ಒಳನೋಟಗಳನ್ನು ತಿಳಿಯಿರಿ."
+        },
+        relationships: {
+          title: "ಪ್ರೀತಿ ಮತ್ತು ಸಂಬಂಧಗಳು",
+          description: "ಸಂಬಂಧಗಳು ಮತ್ತು ಹೊಂದಾಣಿಕೆಯ ಕುರಿತು ಸಾಂಪ್ರದಾಯಿಕ ಸಂಖ್ಯಾಶಾಸ್ತ್ರದ ದೃಷ್ಟಿಕೋನವನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಿ."
+        },
+        finance: {
+          title: "ಹಣಕಾಸು ಮತ್ತು ಸಮೃದ್ಧಿ",
+          description: "ಹಣಕಾಸಿನ ಗುರಿಗಳು ಮತ್ತು ಸ್ಥಿರತೆಗೆ ಸಂಬಂಧಿಸಿದ ಸಂಖ್ಯೆಗಳ ಸಾಂಕೇತಿಕ ಅರ್ಥಗಳನ್ನು ತಿಳಿಯಿರಿ."
+        },
+        personal: {
+          title: "ವೈಯಕ್ತಿಕ ಬೆಳವಣಿಗೆ",
+          description: "ಸ್ವಯಂ ಅರಿವು, ಆತ್ಮವಿಶ್ವಾಸ ಮತ್ತು ವೈಯಕ್ತಿಕ ಅಭಿವೃದ್ಧಿಗೆ ಸಂಬಂಧಿಸಿದ ಒಳನೋಟಗಳನ್ನು ತಿಳಿಯಿರಿ."
+        }
+      },
+
+      processLabel: "ಸಲಹೆ ಪ್ರಕ್ರಿಯೆ",
+      processTitle: "ಇದು ಹೇಗೆ",
+      processTitleHighlight: "ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ",
+
+      process: {
+        stepOneTitle: "ನಿಮ್ಮ ವಿವರಗಳನ್ನು ನೀಡಿ",
+        stepOneText: "ಸಂಖ್ಯಾಶಾಸ್ತ್ರ ಸಲಹೆಗಾಗಿ ನಿಮ್ಮ ಹೆಸರು ಮತ್ತು ಜನ್ಮ ದಿನಾಂಕವನ್ನು ಹಂಚಿಕೊಳ್ಳಿ.",
+        stepTwoTitle: "ಸಂಖ್ಯೆಗಳ ವಿಶ್ಲೇಷಣೆ",
+        stepTwoText: "ಆಚಾರ್ಯರು ಸಾಂಪ್ರದಾಯಿಕ ಸಂಖ್ಯಾಶಾಸ್ತ್ರ ಪದ್ಧತಿಯ ಮೂಲಕ ಸಂಬಂಧಿತ ಸಂಖ್ಯೆಗಳನ್ನು ಅಧ್ಯಯನ ಮಾಡುತ್ತಾರೆ.",
+        stepThreeTitle: "ವೈಯಕ್ತಿಕ ಮಾರ್ಗದರ್ಶನ ಪಡೆಯಿರಿ",
+        stepThreeText: "ನಿಮ್ಮ ಸಲಹೆಯ ಆಧಾರದ ಮೇಲೆ ಸಂಖ್ಯೆಗಳ ವಿವರಣೆ ಮತ್ತು ಮಾರ್ಗದರ್ಶನವನ್ನು ಪಡೆಯಿರಿ."
+      },
+
+      ctaLabel: "ನಿಮ್ಮ ಪಯಣವನ್ನು ಪ್ರಾರಂಭಿಸಿ",
+      ctaTitle: "ನಿಮ್ಮ ಸಂಖ್ಯೆಗಳು",
+      ctaTitleHighlight: "ಏನು ತಿಳಿಸುತ್ತವೆ ಎಂಬುದನ್ನು ಅರಿಯಿರಿ",
+      ctaDescription:
+        "ವೈಯಕ್ತಿಕ ಸಂಖ್ಯಾಶಾಸ್ತ್ರ ಮಾರ್ಗದರ್ಶನಕ್ಕಾಗಿ ಅನುಭವಿ ಆಚಾರ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+      ctaButton: "ಸಲಹೆ ಬುಕ್ ಮಾಡಿ"
+    },
+
+    tarot: {
+      heroLabel: "ಟ್ಯಾರೋ ಮಾರ್ಗದರ್ಶನ",
+      heroTitle: "ನಿಮ್ಮ ಜೀವನದ",
+      heroHighlight: " ಗುಪ್ತ ಸಂದೇಶಗಳನ್ನು ತಿಳಿಯಿರಿ",
+      heroDescription:
+        "ಅನುಭವಿ ಟ್ಯಾರೋ ರೀಡರ್‌ಗಳ ಮೂಲಕ ಪ್ರೀತಿ, ವೃತ್ತಿ, ಸಂಬಂಧಗಳು ಮತ್ತು ಜೀವನದ ಪ್ರಮುಖ ನಿರ್ಧಾರಗಳ ಕುರಿತು ಮಾರ್ಗದರ್ಶನ ಪಡೆಯಿರಿ.",
+      bookButton: "ಟ್ಯಾರೋ ರೀಡಿಂಗ್ ಬುಕ್ ಮಾಡಿ",
+      exploreButton: "ರೀಡಿಂಗ್‌ಗಳನ್ನು ನೋಡಿ",
+      trustOne: "ಅನುಭವಿ ರೀಡರ್‌ಗಳು",
+      trustTwo: "ಖಾಸಗಿ ಸಮಾಲೋಚನೆ",
+      trustThree: "ಹಿಂದಿ · ಇಂಗ್ಲಿಷ್ · ಕನ್ನಡ",
+
+      servicesLabel: "ಟ್ಯಾರೋ ರೀಡಿಂಗ್‌ಗಳು",
+      servicesTitle: "ಪ್ರತಿಯೊಂದು ಪ್ರಶ್ನೆಗೂ",
+      servicesHighlight: " ಸೂಕ್ತ ಮಾರ್ಗದರ್ಶನ",
+      servicesDescription:
+        "ನೀವು ಉತ್ತಮವಾಗಿ ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಬಯಸುವ ವಿಷಯಕ್ಕೆ ಅನುಗುಣವಾಗಿ ಟ್ಯಾರೋ ಮಾರ್ಗದರ್ಶನವನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
+      exploreReading: "ರೀಡಿಂಗ್ ನೋಡಿ",
+
+      services: {
+        reading: {
+          title: "ಟ್ಯಾರೋ ರೀಡಿಂಗ್",
+          description:
+            "ನಿಮ್ಮ ಪ್ರಸ್ತುತ ಪರಿಸ್ಥಿತಿ, ಸಂಬಂಧಗಳು ಮತ್ತು ಜೀವನದ ಪ್ರಯಾಣದ ಕುರಿತು ಅರ್ಥಪೂರ್ಣ ಒಳನೋಟಗಳನ್ನು ಪಡೆಯಿರಿ."
+        },
+        love: {
+          title: "ಪ್ರೀತಿ ಮತ್ತು ಸಂಬಂಧಗಳು",
+          description:
+            "ನಿಮ್ಮ ಪ್ರೇಮ ಜೀವನ ಮತ್ತು ಸಂಬಂಧಗಳಿಗೆ ಸಂಬಂಧಿಸಿದ ಪ್ರಶ್ನೆಗಳ ಕುರಿತು ಮಾರ್ಗದರ್ಶನ ಪಡೆಯಿರಿ."
+        },
+        career: {
+          title: "ವೃತ್ತಿ ಮತ್ತು ಹಣಕಾಸು",
+          description:
+            "ವೃತ್ತಿ ನಿರ್ಧಾರಗಳು, ಅವಕಾಶಗಳು ಮತ್ತು ಹಣಕಾಸಿನ ಪರಿಸ್ಥಿತಿಗಳ ಕುರಿತು ಮಾರ್ಗದರ್ಶನ ಪಡೆಯಿರಿ."
+        },
+        future: {
+          title: "ಭವಿಷ್ಯದ ಮಾರ್ಗದರ್ಶನ",
+          description:
+            "ಜೀವನದ ಪ್ರಮುಖ ನಿರ್ಧಾರಗಳಿಗಾಗಿ ಸಾಧ್ಯವಿರುವ ಮಾರ್ಗಗಳು ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಮಾರ್ಗದರ್ಶನವನ್ನು ತಿಳಿಯಿರಿ."
+        }
+      },
+
+      processLabel: "ಸರಳ ಪ್ರಕ್ರಿಯೆ",
+      processTitle: "ನಿಮ್ಮ ರೀಡಿಂಗ್",
+      processHighlight: " 3 ಹಂತಗಳಲ್ಲಿ",
+
+      process: {
+        one: {
+          title: "ರೀಡಿಂಗ್ ಆಯ್ಕೆಮಾಡಿ",
+          description:
+            "ನಿಮಗೆ ಬೇಕಾದ ಮಾರ್ಗದರ್ಶನದ ಪ್ರಕಾರವನ್ನು ಆಯ್ಕೆಮಾಡಿ."
+        },
+        two: {
+          title: "ರೀಡರ್ ಜೊತೆ ಸಂಪರ್ಕಿಸಿ",
+          description:
+            "ಲಭ್ಯವಿರುವ ಟ್ಯಾರೋ ರೀಡರ್ ಮತ್ತು ನಿಮ್ಮ ಇಷ್ಟದ ಸಮಾಲೋಚನಾ ವಿಧಾನವನ್ನು ಆಯ್ಕೆಮಾಡಿ."
+        },
+        three: {
+          title: "ಮಾರ್ಗದರ್ಶನ ಪಡೆಯಿರಿ",
+          description:
+            "ನಿಮ್ಮ ಪ್ರಶ್ನೆಗಳನ್ನು ಚರ್ಚಿಸಿ ಮತ್ತು ವೈಯಕ್ತಿಕ ಟ್ಯಾರೋ ರೀಡಿಂಗ್ ಪಡೆಯಿರಿ."
+        }
+      },
+
+      symbolsLabel: "ಟ್ಯಾರೋ ಸಂಕೇತಗಳು",
+      symbolsTitle: "ಪ್ರತಿಯೊಂದು ಕಾರ್ಡ್‌ಗೂ",
+      symbolsHighlight: " ಒಂದು ಕಥೆಯಿದೆ",
+      symbolsDescription:
+        "ಟ್ಯಾರೋ ಕಾರ್ಡ್‌ಗಳ ಸಂಕೇತಗಳು ಮತ್ತು ಚಿತ್ರಗಳು ಭಾವನೆಗಳು, ಸಾಧ್ಯತೆಗಳು ಮತ್ತು ವಿಭಿನ್ನ ದೃಷ್ಟಿಕೋನಗಳನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಸಹಾಯ ಮಾಡುತ್ತವೆ.",
+
+      symbols: {
+        sun: {
+          title: "ದಿ ಸನ್",
+          description:
+            "ಸಕಾರಾತ್ಮಕ ಶಕ್ತಿ, ಸ್ಪಷ್ಟತೆ ಮತ್ತು ಹೊಸ ಅವಕಾಶಗಳ ಸಂಕೇತ."
+        },
+        moon: {
+          title: "ದಿ ಮೂನ್",
+          description:
+            "ಅಂತಃಪ್ರಜ್ಞೆ, ಭಾವನೆಗಳು ಮತ್ತು ಆಳವಾದ ತಿಳುವಳಿಕೆಯ ಅಗತ್ಯವಿರುವ ವಿಷಯಗಳ ಸಂಕೇತ."
+        },
+        star: {
+          title: "ದಿ ಸ್ಟಾರ್",
+          description:
+            "ಭರವಸೆ, ಸ್ಫೂರ್ತಿ ಮತ್ತು ಹೊಸ ಆತ್ಮವಿಶ್ವಾಸದ ಸಂಕೇತ."
+        }
+      },
+
+      ctaLabel: "ಮಾರ್ಗದರ್ಶನ ಪಡೆಯಲು ಸಿದ್ಧರಿದ್ದೀರಾ?",
+      ctaTitle: "ನಿಮ್ಮ ಪ್ರಶ್ನೆಯನ್ನು ಕೇಳಿ.",
+      ctaHighlight: " ನಿಮ್ಮ ದಾರಿಯನ್ನು ಕಂಡುಕೊಳ್ಳಿ.",
+      ctaDescription:
+        "ಅನುಭವಿ ಟ್ಯಾರೋ ರೀಡರ್ ಜೊತೆ ಸಂಪರ್ಕಿಸಿ ಮತ್ತು ನಿಮ್ಮ ವೈಯಕ್ತಿಕ ಸಮಾಲೋಚನೆಯನ್ನು ಪ್ರಾರಂಭಿಸಿ.",
+      ctaButton: "ಟ್ಯಾರೋ ಸಮಾಲೋಚನೆ ಬುಕ್ ಮಾಡಿ"
+    },
+
 
     //======================================================
     // FOOTER

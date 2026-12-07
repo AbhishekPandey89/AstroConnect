@@ -1,11 +1,14 @@
+
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import "./VastuConsultation.css";
 import { createVastuConsultation } from "../../services/api";
 import { useAuth } from "../../context/AuthContext";
+import { useLanguage } from "../../context/LanguageContext";
 
 function VastuConsultation() {
   const { user, token } = useAuth();
+  const { t } = useLanguage();
   const navigate = useNavigate();
 
   const [form, setForm] = useState({
@@ -35,7 +38,6 @@ function VastuConsultation() {
   const handleSubmit = async (e) => {
     e.preventDefault();
 
-    // Login check
     if (!token || !user) {
       navigate("/login", {
         state: {
@@ -44,7 +46,6 @@ function VastuConsultation() {
           },
         },
       });
-
       return;
     }
 
@@ -57,7 +58,7 @@ function VastuConsultation() {
       if (!response.success) {
         setError(
           response.message ||
-            "Unable to submit consultation request."
+            t("vastuConsultation", "submitError")
         );
         return;
       }
@@ -75,14 +76,11 @@ function VastuConsultation() {
         email: user?.email || "",
       });
     } catch (err) {
-      console.error(
-        "Vastu consultation error:",
-        err
-      );
+      console.error("Vastu consultation error:", err);
 
       setError(
         err.message ||
-          "Unable to submit consultation request."
+          t("vastuConsultation", "submitError")
       );
     } finally {
       setSubmitting(false);
@@ -95,48 +93,45 @@ function VastuConsultation() {
 
         {/* Heading */}
         <div className="vastu-consultation-heading">
-          <span className="section-label">
-            ✦ VASTU CONSULTATION
+          <span className="vastu-consultation-label">
+            ✦ {t("vastuConsultation", "label")}
           </span>
 
           <h2>
-            Get Personalised
-            <span> Vastu Guidance</span>
+            {t("vastuConsultation", "headingStart")}
+            <span>
+              {" "}{t("vastuConsultation", "headingHighlight")}
+            </span>
           </h2>
 
           <p>
-            Share your property details and our Vastu experts
-            will help you understand the energy and direction
-            of your space.
+            {t("vastuConsultation", "description")}
           </p>
         </div>
 
-        {/* Form */}
+        {/* Form Card */}
         <div className="vastu-consultation-card">
 
           {submitted ? (
             <div className="vastu-success-message">
-
               <div className="vastu-success-icon">
                 ✓
               </div>
 
               <h3>
-                Consultation Request Received
+                {t("vastuConsultation", "successTitle")}
               </h3>
 
               <p>
-                Thank you for sharing your details.
-                Our Vastu expert will contact you soon.
+                {t("vastuConsultation", "successDescription")}
               </p>
 
               <button
                 type="button"
                 onClick={() => setSubmitted(false)}
               >
-                Submit Another Request
+                {t("vastuConsultation", "submitAnother")}
               </button>
-
             </div>
           ) : (
             <form onSubmit={handleSubmit}>
@@ -152,7 +147,7 @@ function VastuConsultation() {
                 {/* Property Type */}
                 <div className="vastu-form-group">
                   <label htmlFor="propertyType">
-                    Property Type *
+                    {t("vastuConsultation", "propertyType")} *
                   </label>
 
                   <select
@@ -163,27 +158,22 @@ function VastuConsultation() {
                     required
                   >
                     <option value="">
-                      Select Property Type
+                      {t("vastuConsultation", "selectPropertyType")}
                     </option>
-
                     <option value="home">
-                      Home
+                      {t("vastuConsultation", "home")}
                     </option>
-
                     <option value="office">
-                      Office
+                      {t("vastuConsultation", "office")}
                     </option>
-
                     <option value="shop">
-                      Shop / Business
+                      {t("vastuConsultation", "shop")}
                     </option>
-
                     <option value="plot">
-                      Plot
+                      {t("vastuConsultation", "plot")}
                     </option>
-
                     <option value="factory">
-                      Factory
+                      {t("vastuConsultation", "factory")}
                     </option>
                   </select>
                 </div>
@@ -191,7 +181,7 @@ function VastuConsultation() {
                 {/* Property Size */}
                 <div className="vastu-form-group">
                   <label htmlFor="propertySize">
-                    Property Size
+                    {t("vastuConsultation", "propertySize")}
                   </label>
 
                   <input
@@ -200,14 +190,14 @@ function VastuConsultation() {
                     name="propertySize"
                     value={form.propertySize}
                     onChange={handleChange}
-                    placeholder="e.g. 30 × 50 ft"
+                    placeholder={t("vastuConsultation", "sizePlaceholder")}
                   />
                 </div>
 
                 {/* Location */}
                 <div className="vastu-form-group">
                   <label htmlFor="location">
-                    Property Location *
+                    {t("vastuConsultation", "location")} *
                   </label>
 
                   <input
@@ -216,7 +206,7 @@ function VastuConsultation() {
                     name="location"
                     value={form.location}
                     onChange={handleChange}
-                    placeholder="Enter city / location"
+                    placeholder={t("vastuConsultation", "locationPlaceholder")}
                     required
                   />
                 </div>
@@ -224,7 +214,7 @@ function VastuConsultation() {
                 {/* Facing */}
                 <div className="vastu-form-group">
                   <label htmlFor="facing">
-                    Property Facing
+                    {t("vastuConsultation", "facing")}
                   </label>
 
                   <select
@@ -234,39 +224,31 @@ function VastuConsultation() {
                     onChange={handleChange}
                   >
                     <option value="">
-                      Select Direction
+                      {t("vastuConsultation", "selectDirection")}
                     </option>
-
                     <option value="north">
-                      North
+                      {t("vastuConsultation", "north")}
                     </option>
-
                     <option value="south">
-                      South
+                      {t("vastuConsultation", "south")}
                     </option>
-
                     <option value="east">
-                      East
+                      {t("vastuConsultation", "east")}
                     </option>
-
                     <option value="west">
-                      West
+                      {t("vastuConsultation", "west")}
                     </option>
-
                     <option value="north-east">
-                      North-East
+                      {t("vastuConsultation", "northEast")}
                     </option>
-
                     <option value="north-west">
-                      North-West
+                      {t("vastuConsultation", "northWest")}
                     </option>
-
                     <option value="south-east">
-                      South-East
+                      {t("vastuConsultation", "southEast")}
                     </option>
-
                     <option value="south-west">
-                      South-West
+                      {t("vastuConsultation", "southWest")}
                     </option>
                   </select>
                 </div>
@@ -274,7 +256,7 @@ function VastuConsultation() {
                 {/* Name */}
                 <div className="vastu-form-group">
                   <label htmlFor="name">
-                    Your Name *
+                    {t("vastuConsultation", "name")} *
                   </label>
 
                   <input
@@ -283,7 +265,7 @@ function VastuConsultation() {
                     name="name"
                     value={form.name}
                     onChange={handleChange}
-                    placeholder="Enter your name"
+                    placeholder={t("vastuConsultation", "namePlaceholder")}
                     required
                   />
                 </div>
@@ -291,7 +273,7 @@ function VastuConsultation() {
                 {/* Phone */}
                 <div className="vastu-form-group">
                   <label htmlFor="phone">
-                    Phone Number *
+                    {t("vastuConsultation", "phone")} *
                   </label>
 
                   <input
@@ -300,7 +282,7 @@ function VastuConsultation() {
                     name="phone"
                     value={form.phone}
                     onChange={handleChange}
-                    placeholder="Enter phone number"
+                    placeholder={t("vastuConsultation", "phonePlaceholder")}
                     required
                   />
                 </div>
@@ -308,7 +290,7 @@ function VastuConsultation() {
                 {/* Email */}
                 <div className="vastu-form-group vastu-form-full">
                   <label htmlFor="email">
-                    Email Address
+                    {t("vastuConsultation", "email")}
                   </label>
 
                   <input
@@ -317,14 +299,14 @@ function VastuConsultation() {
                     name="email"
                     value={form.email}
                     onChange={handleChange}
-                    placeholder="Enter your email"
+                    placeholder={t("vastuConsultation", "emailPlaceholder")}
                   />
                 </div>
 
                 {/* Concern */}
                 <div className="vastu-form-group vastu-form-full">
                   <label htmlFor="concern">
-                    Tell Us About Your Vastu Concern
+                    {t("vastuConsultation", "concern")}
                   </label>
 
                   <textarea
@@ -332,7 +314,7 @@ function VastuConsultation() {
                     name="concern"
                     value={form.concern}
                     onChange={handleChange}
-                    placeholder="Describe your Vastu concern, property issue or what you would like guidance about..."
+                    placeholder={t("vastuConsultation", "concernPlaceholder")}
                     rows="5"
                   />
                 </div>
@@ -341,9 +323,8 @@ function VastuConsultation() {
 
               {/* Footer */}
               <div className="vastu-form-footer">
-
                 <p>
-                  🔒 Your information is kept private.
+                  🔒 {t("vastuConsultation", "privacy")}
                 </p>
 
                 <button
@@ -352,17 +333,14 @@ function VastuConsultation() {
                   disabled={submitting}
                 >
                   {submitting
-                    ? "Submitting..."
-                    : "Request Consultation →"}
+                    ? t("vastuConsultation", "submitting")
+                    : t("vastuConsultation", "submitButton")}
                 </button>
-
               </div>
 
             </form>
           )}
-
         </div>
-
       </div>
     </section>
   );
